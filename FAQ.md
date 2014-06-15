@@ -1,3 +1,5 @@
+# Frequently Asked Questions
+
 Question in bold, answer in normal font. Short items only (2-3 lines).
 
 ### For beginners
