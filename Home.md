@@ -1,4 +1,4 @@
-# TMB Wiki
+# Welcome to the TMB Wiki
 
 TMB (Template Model Builder) is an R package for fitting statistical latent variable models to data. It is strongly inspired by [ADMB](www.admb-project.org). Unlike most other R packages the model is formulated in C++. This provides great flexibility, but requires some familiarity with the C/C++ programming language.
 
