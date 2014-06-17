@@ -1,9 +1,9 @@
 TMB is a tool for doing parameter estimation in latent variable model. Its basic functionality is the ability to calculate derivatives of (likelihood) functions. A TMB project contains two parts:
 * **C++ file** which implements the objective function (usually the negative log likelihood)
 * **R file** which sets up data, calls the C++ function, and maximizes the likelihood
-This tutorial assumes familiarity with R but not so much with C++.
+We assume familiarity with R but not so much with C++.
 
-This tutorial explains how this works for a simple model where we have data _X<sub>1</sub>,...,X<sub>1</sub> ~ iid N(mu,sigma)_. 
+This tutorial explains how this works for a simple model where we have data _X<sub>1</sub>,...,X<sub>n</sub> ~ iid N(mu,sigma)_. 
 
 ### Writing the C++ function
 The skeleton of any C++ program in TMB is
@@ -30,11 +30,11 @@ Next, we provide code for the negative log likelihood:
   Type f;                                         // Defines a variable of type "Type"
   f = -sum(dnorm(x,mu,sigma,1));
 ```
-All variables in C++ must be given a type. The objective function `f` is of the special TMB
-type `Type`. (`x`, `mu` and `sigma` are implicitly also of this type.). The only other
+All variables in C++ must be given a type. The objective function f is of the special TMB
+type `Type`. (x, mu and sigma are implicitly also of this type.). The only other
 type used in TMB is `int` (standard C++ integer) which we do not use in this tutorial.
 The code used to calculate the normal density should be clear to R users. TMB attempts to
-provide R styled probability distributions:
+provide R style probability distributions:
 * Vector arguments are allowed, but vectors must all be of the same length
 * The argument `1` above corresponds to `log = TRUE` in R.
 
@@ -44,21 +44,21 @@ will be compiled from inside R below.
 ### Calling the function from R
 Now that we have written the C++ function we can call it from R. 
 
-We start R and generate data
+We start an R session and generate data
 ```R
-n = 100
-x = rnorm(n=n,mean=0,sd=1)          # Generate data
+> n = 100
+> x = rnorm(n=n,mean=0,sd=1)          # Generate data
 ```
 We next compile and links the C++ function
 ```R
-library(TMB)                          
-compile("tutorial.cpp")               # Compile the C++ file
-dyn.load("tutorial.so")               # Dynamically link the C++ code
+> library(TMB)                          
+> compile("tutorial.cpp")               # Compile the C++ file
+> dyn.load("tutorial.so")               # Dynamically link the C++ code
 ```
 
 We then constructs and R object (f) that represents our C++ function.
 ```R
-f = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1))
+> f = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1))
 ```
 This assigns values to the data vector (x) and default values to the parameters (mu and sigma).
 The variable names (x, mu and sigma) must correspond to those used in the C++ program,
@@ -77,7 +77,7 @@ Next we can calculate derivatives:
 outer mgc:  95.47669 
          [,1]      [,2]
 [1,] 95.47669 -92.39614
-> f$he(list(mu=1,sigma=1))          # First order derivatives, i.e. the Hessian matrix
+> f$he(list(mu=1,sigma=1))          # Second order derivatives, i.e. the Hessian matrix
           [,1]      [,2]
 [1,]  100.0000 -190.9534
 [2,] -190.9534  477.1884
@@ -111,8 +111,8 @@ this we define a new object:
 ```R
 f_integrated = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1),random="mu")
 ```
-Note that the difference is the `random="mu"` which tells TMB to integrate wrt. mu.
-Now, sigma is the only parameter left (because mu has been integrated out):
+The difference is the `random="mu"` argument which tells TMB to integrate wrt. mu.
+sigma is now the only parameter left (because mu has been integrated out):
 ```R
 > fit2 = nlminb(f_integrated$par,f_integrated$fn,f_integrated$gr,lower=c(0.00001),upper=c(10.0))
 > print(fit2)
@@ -130,7 +130,7 @@ Conclusion: the integration of the likelihood brings in the factor `n/(n-1)`. Co
 
 
 ### Complete code used in this tutorial
-C++ function:
+C++ file `tutorial.cpp`:
 ```c++
 #include <TMB.hpp>                            // Links in the TMB libraries
 
