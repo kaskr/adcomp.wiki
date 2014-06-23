@@ -5,7 +5,7 @@ The TMB documentation consists of three parts:
 * **C++ functions** are documented via [Doxygen](http://en.wikipedia.org/wiki/Doxygen)
   * Referred to as API. Docs are generated directly from source code.
   * You need to manually run doxygen to build the docs (see main readme file). 
-  * There exists a precompiled version of the docs: [C++ function documentation (API)](http://www.imm.dtu.dk/~kaskr/tmbdoc/ ), but this will not always contain the latest changes to the source code.
+  * There exists a precompiled version of the docs: [C++ function documentation (API)](http://folk.uib.no/hsk021/tmbdoc/), but this will not always contain the latest changes to the source code.
 * **Example colletion** When you download TMB from github (by cloning or getting the zip file) you automatically get a large collection of examples.
   * Examples are placed in the folder `tmb_examples`.
   * Each example has two parts: `.R` and `.cpp` file.
