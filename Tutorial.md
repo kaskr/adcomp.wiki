@@ -1,6 +1,6 @@
-TMB is a tool for doing parameter estimation in latent variable model. Its basic functionality is the ability to calculate derivatives of (likelihood) functions. A TMB project contains two parts:
-* **C++ file** which implements the objective function (usually the negative log likelihood)
-* **R file** which sets up data, calls the C++ function, and maximizes the likelihood
+TMB is a tool for doing parameter estimation in latent variable models. Its basic functionality is the ability to calculate derivatives of (likelihood) functions. A TMB project contains two parts:
+* **C++ file** which defines the objective function (usually the negative log likelihood)
+* **R file** which sets up data, calls the C++ function, and minimizes the objective function
 We assume familiarity with R but not so much with C++.
 
 This tutorial explains how this works for a simple model where we have data _X<sub>1</sub>,...,X<sub>n</sub> ~ iid N(mu,sigma)_. 
@@ -82,7 +82,7 @@ outer mgc:  95.47669
 [1,]  100.0000 -190.9534
 [2,] -190.9534  477.1884
 ```
-Finally we can maximize the likelihood function wrt. the parameters (shortened output):
+Finally we can maximize the likelihood function with respect to (wrt) the parameters (shortened output):
 ```R
 > fit = nlminb(f$par,f$fn,f$gr,lower=c(-10,0.0),upper=c(10.0,10.0))
 > print(fit)
@@ -106,7 +106,7 @@ you deal with random parameters.
 
 In our model there are no random parameters, but we can still formally 
 integrate the likelihood. In R notation we shall integrate
-`prod(dnorm(x=x,mean=mu,sd=sigma,log=FALSE))` wrt. mu. To instruct TMB to do
+`prod(dnorm(x=x,mean=mu,sd=sigma,log=FALSE))` wrt mu. To instruct TMB to do
 this we define a new object:
 ```R
 f_integrated = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1),random="mu")
