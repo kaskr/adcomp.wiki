@@ -1,6 +1,6 @@
 TMB is a tool for doing parameter estimation in latent variable models. Its basic functionality is the ability to calculate derivatives of (likelihood) functions. A TMB project contains two parts:
 * **C++ file** which defines the objective function (usually the negative log likelihood)
-* **R file** which sets up data, calls the C++ function, and minimizes the objective function
+* **R file** which sets up data, calls the C++ function, and minimizes the objective function.
 We assume familiarity with R but not so much with C++.
 
 This tutorial explains how this works for a simple model where we have data _X<sub>1</sub>,...,X<sub>n</sub> ~ iid N(mu,sigma)_. 
