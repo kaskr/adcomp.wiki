@@ -129,6 +129,11 @@ Conclusion: the integration of the likelihood brings in the factor `n/(n-1)`. Co
 (It is called the REML estimator).
 
 
+### Where do I go from here?
+The available documentation is summarized [here](https://github.com/kaskr/adcomp/wiki/Documentation).
+
+
+
 ### Complete code used in this tutorial
 C++ file `tutorial.cpp`:
 ```c++
