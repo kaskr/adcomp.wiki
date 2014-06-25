@@ -111,7 +111,7 @@ this we define a new object:
 ```R
 f_integrated = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1),random="mu")
 ```
-The difference is the `random="mu"` argument which tells TMB to integrate wrt. mu.
+The difference is the `random="mu"` argument which tells TMB to integrate wrt mu.
 sigma is now the only parameter left (because mu has been integrated out):
 ```R
 > fit2 = nlminb(f_integrated$par,f_integrated$fn,f_integrated$gr,lower=c(0.00001),upper=c(10.0))
@@ -146,7 +146,6 @@ Type objective_function<Type>::operator() ()
   PARAMETER(mu);
   PARAMETER(sigma);
 
-  
   Type f;
   f = -sum(dnorm(x,mu,sigma,1));
 
