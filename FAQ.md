@@ -4,10 +4,14 @@ Question in bold, answer in normal font. Short items only (2-3 lines).
 
 ### For beginners
 * **What is TMB?** An R package based on AD (Automatic differentiation) for fitting latent variable models in statistics.
-* **What can TMB do that Excel, R, ADMB and/or INLA cannot? Why should I invest in learning TMB?**?
-* **How do I teach myself TMB?**
+* **What can TMB do that R, ADMB and/or INLA cannot? Why should I invest in learning TMB?**? TMB is strongly inspired by ADMB, but is faster for latent variable models and has better functionality for GMRF models. TMB do not directly provide Bayesian inference, but frequentist style empirical Bayes, but is more
+flexible in model formulation than R-INLA.
+* **How do I teach myself TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Courses will be announced as News (under github issues).
 * **Where can I find good examples and documentation of TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Then look through the examples that comes with TMB. 
-* **I'm ready to publish! How do I cite TMB?**
+* **I'm ready to publish! How do I cite TMB?** Paper in preparation...
+
+### Documentation
+* **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in CppAD. General rule: basic matematical functions are in CppAD, while probability stuff is part in TMB.
 
 ### R interface
 * 
