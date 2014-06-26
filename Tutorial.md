@@ -6,40 +6,51 @@ We assume familiarity with R but not so much with C++.
 This tutorial explains how this works for a simple model where we have data _X<sub>1</sub>,...,X<sub>n</sub> ~ iid N(mu,sigma)_. 
 
 ### Writing the C++ function
-The skeleton of any C++ program in TMB is
+The C++ code that evaluates the (negative) log likelihood in this model is:
 ```c++
-#include <TMB.hpp>                                 // Links in the TMB libraries
+#include <TMB.hpp>                                // Links in the TMB libraries
 
 template<class Type>
 Type objective_function<Type>::operator() ()
 {
-                                                   // The code for the objective function goes between { and }
+  DATA_VECTOR(x);                                 // Data vector transmitted from R
+  PARAMETER(mu);                                  // Parameter value transmitted from R
+  PARAMETER(sigma);                               //                 
+
+  Type f;                                         // Declare the "objective function" (neg. log. likelihood)
+  f = -sum(dnorm(x,mu,sigma,1));                  // Use R-style call to normal density
+
+  return f;
 }
-```
+``````
 Recall that `//` marks the beginning of a comment in C++ (that extends to the end of line).
 
-Next, we list the variables of the model (_parameters_ and _data_ in statistical terminology). These variables will be read from R when the function is called.
+The variables of the model (_parameters_ and _data_ in statistical terminology)
 ```c++
   DATA_VECTOR(x);                                 // Our observations read from R
   PARAMETER(mu);                                  // Derivatives can ONLY be calculated for parameters
   PARAMETER(sigma);
 ```
+will be read from R when the function is called.
 
-Next, we provide code for the negative log likelihood:
+The return value is held by the variable `f` which must be declared explicitly:
 ```c++
-  Type f;                                         // Defines a variable of type "Type"
-  f = -sum(dnorm(x,mu,sigma,1));
+  Type f;                                         // Declare the "objective function" (neg. log. likelihood)
 ```
-All variables in C++ must be given a type. The objective function f is of the special TMB
-type `Type`. (x, mu and sigma are implicitly also of this type.). The only other
-type used in TMB is `int` (standard C++ integer) which we do not use in this tutorial.
+You can name this variable whatever you like, e.g. `nll`. The `Type` keyword is the special
+TMB type that is used for all variables (except that `int` is allowed in some contexts).
+The macro DATA_VECTOR(x) amounts to `vector<Type> x`, while PARAMETER(mu) amounts to `Type mu`, 
+and hence also adhere to this rule.
+The ordinary C++ types `float` and `double` are not used in TMB.
+
+Finally, we evaluate the negative log likelihood:
+```c++
+  f = -sum(dnorm(x,mu,sigma,true));
+```
 The code used to calculate the normal density should be clear to R users. TMB attempts to
 provide R style probability distributions:
 * Vector arguments are allowed, but vectors must all be of the same length
-* The argument `1` above corresponds to `log = TRUE` in R.
-
-The complete C++ function is given at the end of this tutorial. The C++ function
-will be compiled from inside R below.
+* The argument `true` above corresponds to `log = TRUE` in R.
 
 ### Calling the function from R
 Now that we have written the C++ function we can call it from R. 
@@ -131,24 +142,3 @@ Conclusion: the integration of the likelihood brings in the factor `n/(n-1)`. Co
 
 ### Where do I go from here?
 The available documentation is summarized [here](https://github.com/kaskr/adcomp/wiki/Documentation).
-
-
-
-### Complete code used in this tutorial
-C++ file `tutorial.cpp`:
-```c++
-#include <TMB.hpp>                            // Links in the TMB libraries
-
-template<class Type>
-Type objective_function<Type>::operator() ()
-{
-  DATA_VECTOR(x);
-  PARAMETER(mu);
-  PARAMETER(sigma);
-
-  Type f;
-  f = -sum(dnorm(x,mu,sigma,1));
-
-    return f;
-}
-```
