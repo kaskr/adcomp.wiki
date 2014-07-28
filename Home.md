@@ -12,7 +12,7 @@ TMB (Template Model Builder) is an R package for fitting statistical latent vari
 
 Links to other wikipages
 * [Code--snippets](Code--snippets)
-* [Developmen](Development)
+* [Development](Development)
 * [Documentation](Documentation)
 * [FAQ](FAQ)
 * [Papers-using-TMB](Papers-using-TMB)
