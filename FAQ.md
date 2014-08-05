@@ -10,6 +10,9 @@ flexible in model formulation than R-INLA.
 * **Where can I find good examples and documentation of TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Then look through the examples that comes with TMB. 
 * **I'm ready to publish! How do I cite TMB?** Paper in preparation...
 
+### For ADMB users
+* **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluted `x`.
+
 ### Documentation
 * **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in CppAD. General rule: basic matematical functions are in CppAD, while probability stuff is part in TMB.
 
