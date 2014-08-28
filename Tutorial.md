@@ -57,19 +57,19 @@ Now that we have written the C++ function we can call it from R.
 
 We start an R session and generate data
 ```R
-> n = 100
-> x = rnorm(n=n,mean=0,sd=1)          # Generate data
+ n = 100
+ x = rnorm(n=n,mean=0,sd=1)          # Generate data
 ```
-We next compile and links the C++ function
+We next compile and links the C++ function (which we have put in the file "tutorial.cpp")
 ```R
-> library(TMB)                          
-> compile("tutorial.cpp")               # Compile the C++ file
-> dyn.load("tutorial.so")               # Dynamically link the C++ code
+ library(TMB)                          
+ compile("tutorial.cpp")               # Compile the C++ file
+ dyn.load(dynlib("tutorial"))               # Dynamically link the C++ code
 ```
 
 We then constructs and R object (f) that represents our C++ function.
 ```R
-> f = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1))
+ f = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1))
 ```
 This assigns values to the data vector (x) and default values to the parameters (mu and sigma).
 The variable names (x, mu and sigma) must correspond to those used in the C++ program,
@@ -77,26 +77,26 @@ or otherwise TMB will complain.
 
 We can now call the C++ function and compare to the value obtained internally in R:
 ```R
-> f$fn(list(mu=1,sigma=1))          # Call TMB function value
+ f$fn(list(mu=1,sigma=1))          # Call TMB function value
 [1] 188.0919
-> -sum(dnorm(x,mean=1,sd=1,log=T))  # Verify that we get the same in R
+ -sum(dnorm(x,mean=1,sd=1,log=T))  # Verify that we get the same in R
 [1] 188.0919
 ```
 Next we can calculate derivatives:
 ```R
-> f$gr(list(mu=1,sigma=1))          # First order derivatives (w.r.t mu and sigma)
+ f$gr(list(mu=1,sigma=1))          # First order derivatives (w.r.t mu and sigma)
 outer mgc:  95.47669 
          [,1]      [,2]
 [1,] 95.47669 -92.39614
-> f$he(list(mu=1,sigma=1))          # Second order derivatives, i.e. the Hessian matrix
+ f$he(list(mu=1,sigma=1))          # Second order derivatives, i.e. the Hessian matrix
           [,1]      [,2]
 [1,]  100.0000 -190.9534
 [2,] -190.9534  477.1884
 ```
 Finally we can maximize the likelihood function with respect to (wrt) the parameters (shortened output):
 ```R
-> fit = nlminb(f$par,f$fn,f$gr,lower=c(-10,0.0),upper=c(10.0,10.0))
-> print(fit)
+ fit = nlminb(f$par,f$fn,f$gr,lower=c(-10,0.0),upper=c(10.0,10.0))
+ print(fit)
 $par
         mu      sigma 
 0.04523311 1.00617174 
@@ -104,7 +104,7 @@ $par
 Remember that this yields the maximum likelihood estimate of sigma (the one that divides
 by n rather than n-1). The corresponding estimate evaluated in R is
 ```R
-> sd(x)/sqrt(n/(n-1))
+ sd(x)/sqrt(n/(n-1))
 [1] 1.006172
 ```
 
@@ -125,15 +125,15 @@ f_integrated = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1),random="mu
 The difference is the `random="mu"` argument which tells TMB to integrate wrt mu.
 sigma is now the only parameter left (because mu has been integrated out):
 ```R
-> fit2 = nlminb(f_integrated$par,f_integrated$fn,f_integrated$gr,lower=c(0.00001),upper=c(10.0))
-> print(fit2)
+ fit2 = nlminb(f_integrated$par,f_integrated$fn,f_integrated$gr,lower=c(0.00001),upper=c(10.0))
+ print(fit2)
 $par
    sigma 
 1.011241 
 ```
 which happens to be the ordinary empirical standard deviation:
 ```R
-> sd(x)
+ sd(x)
 [1] 1.011241
 ```
 Conclusion: the integration of the likelihood brings in the factor `n/(n-1)`. Cool???
