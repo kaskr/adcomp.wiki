@@ -26,6 +26,9 @@ flexible in model formulation than R-INLA.
 * **Which probability distributions are available?** You find a list of available distributions under 
      "R style probability distributions" in the 
      [C++ API](https://github.com/kaskr/adcomp/wiki/Documentation) 
+* **How do I choose betweeen models fitted with TMB?** e.g. can I use AIC? Is it possible to extract a DIC value based on an estimated number of parameters, as is done in INLA?
+* **How do I validate a model fitted with TMB?** The linear modelling world has a large set of residual diagnostic tools that can be used to check (qualitatively) for appropriate model specification (e.g. Tukey-anscombe, QQplots, plot residuals vs explanatory variables). How do I approach this type of thing in the context of a TMB model (with e.g. non-Gaussian observation models)?
+
 
 ### Other issues
 * 
