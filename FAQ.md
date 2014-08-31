@@ -8,7 +8,8 @@ Question in bold, answer in normal font. Short items only (2-3 lines).
 flexible in model formulation than R-INLA.
 * **How do I teach myself TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Courses will be announced as News (under github issues).
 * **Where can I find good examples and documentation of TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Then look through the examples that comes with TMB. 
-* **I'm ready to publish! How do I cite TMB?** Paper in preparation...
+* **I'm ready to publish! How do I cite TMB?** Run the following command in R for details:
+`citation("TMB")`
 
 ### For ADMB users
 * **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluted `x`.
