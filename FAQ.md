@@ -35,8 +35,12 @@ An R function to extract the AIC from an optimized (with `nlminb`) model is
 For an example of how to do likelihood ratio test look at the example `lr_test.cpp`.
 * **Is it possible to extract a DIC value ?** There is no special support
 for doing this in TMB.
-* **How do I validate a model fitted with TMB?** The linear modelling world has a large set of residual diagnostic tools that can be used to check (qualitatively) for appropriate model specification (e.g. Tukey-anscombe, QQplots, plot residuals vs explanatory variables). How do I approach this type of thing in the context of a TMB model (with e.g. non-Gaussian observation models)?
-
+* **How do I validate a model fitted with TMB (e.g. residual plots)?** 
+Residual plots are more difficult in models with latent random variables.
+Further, in complex hierarchical models, different model components may 
+require their own set of diagnostics. Hence, it is hard to construct general
+diagnostics techniques in TMB. Examples of special cases may be added in the future.
+ 
 
 ### Other issues
 * 
