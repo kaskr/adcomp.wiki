@@ -15,7 +15,7 @@ flexible in model formulation than R-INLA.
 * **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluted `x`.
 
 ### Documentation
-* **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in CppAD. General rule: basic matematical functions are in CppAD, while probability stuff is part in TMB.
+* **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in CppAD. General rule: basic mathematical functions are in CppAD, while probability stuff is part in TMB.
 
 ### R interface
 * 
