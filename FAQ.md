@@ -13,7 +13,7 @@ flexible in model formulation than R-INLA.
 
 ### For ADMB users
 * **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluted `x`.
-* **Is there a ragged array?** Not directly, but there is a workaround. Example needed.
+* **Is there a ragged array?** On the R side a ragged array is list of vectors. See variable \c raggedArray in example \c lr_test.R
  
 
 ### Documentation
