@@ -11,6 +11,10 @@ flexible in model formulation than R-INLA.
 * **I'm ready to publish! How do I cite TMB?** Run the following command in R for details:
 `citation("TMB")`
 
+### For R users
+* **Is it necessary with a deep knowledge of C++?** No, the C++ code you write looks very much like R.
+There is a brief C++ tutorial in the [C++ API](https://github.com/kaskr/adcomp/wiki/Documentation).
+
 ### For ADMB users
 * **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluted `x`.
 * **Is there a ragged array?** On the R side a ragged array is list of vectors. See variable `raggedArray` in example `lr_test.R`
