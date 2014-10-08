@@ -27,7 +27,7 @@ There is a brief C++ tutorial in the [C++ API](https://github.com/kaskr/adcomp/w
 * 
 
 ### C++ 
-* **Is there a way to create a new vector from a subset of a vector? E.g., in R I would write y=x[3:5].**
+* **How do I create a new vector from a subset of a vector? E.g., in R I would write `y=x[3:5]`.**
 In C++, you could write `vector<Type> y=x.segment(2,3);` The `segment` function and other handy operations are documented in the [Eigen quick reference guide](http://eigen.tuxfamily.org/dox/group__QuickRefPage.html).
 
 ### Statistical models 
