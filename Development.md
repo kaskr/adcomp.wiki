@@ -17,3 +17,27 @@ Conventions
 
 ### Description of branches
 Describe the branches you work on here...
+
+### Distributing coe
+Probably the easiest way to distribute TMB code is to use R's package functionality. You can get a test package working following these steps:
+
+*  `package.skeleton("mypkg")`
+* Copy model.cpp to mypkg/src
+* Add
+`      Depends: TMB`
+      `LinkingTo: TMB`
+
+to file mypkg/DESCRIPTION to ensure that TMB is loaded when mypkg is loaded, and that the TMB source code is found when compiling mypkg.
+
+* Create a file mypkg/R/zzz.R with
+
+`.onLoad <- function(lib, pkg) {`
+    `cat("Loading compiled code...\n")`
+    `library.dynam("mypkg", pkg, lib)`
+`}`
+
+to ensure that the compiled code is loaded when you load the package.
+
+* Pass DLL="mypkg" to all 'MakeADFun' calls.
+
+
