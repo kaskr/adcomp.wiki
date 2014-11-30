@@ -18,7 +18,7 @@ Conventions
 ### Description of branches
 Describe the branches you work on here...
 
-### Distributing coe
+### Distributing code
 Probably the easiest way to distribute TMB code is to use R's package functionality. You can get a test package working following these steps:
 
 *  `package.skeleton("mypkg")`
