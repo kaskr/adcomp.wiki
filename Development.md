@@ -35,6 +35,6 @@ to file mypkg/DESCRIPTION to ensure that TMB is loaded when mypkg is loaded, and
 `}`
 to ensure that the compiled code is loaded when you load the package.
 
-* Pass DLL="mypkg" to all 'MakeADFun' calls.
+* Pass `DLL="mypkg"` to all `MakeADFun` calls.
 
 
