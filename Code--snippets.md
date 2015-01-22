@@ -23,7 +23,7 @@ obj <- MakeADFun(data, parameters)
 save(obj, "temp.RData")
 rm(obj)
 
-## After loading and object, `retape` has to be used to re-create external pointers
+## After loading and object, `retape` re-creates the external pointers
 load("temp.RData")
 ## obj$fn(), obj$report() fail to run because of NULL pointers
 obj$retape()
