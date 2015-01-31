@@ -37,4 +37,50 @@ to ensure that the compiled code is loaded when you load the package.
 
 * Pass `DLL="mypkg"` to all `MakeADFun` calls.
 
+### Locating regressions and bugs
+Suppose you update TMB and suddenly your model runs slow or has other issues.
+To find the commit that caused the problem, we can apply 'git bisect'.
 
+1. Clone a fresh adcomp folder and `cd adcomp`.
+2. Copy a selfcontained test example e.g. 'mymodel.R' and 'mymodel.cpp' to this folder.
+3. Make R-script 'bisect.R' containing:
+
+    ```R
+    ## Re-install TMB and re-compile model:
+    system("make install")
+    library(TMB)
+    system("rm -f *.o *.so")
+    compile("mymodel.cpp")
+    ## Run model under restricted permissions
+    status <- system("ulimit -t 20; R --vanilla < mymodel.R")
+    if(status != 0) stop("Fail")
+    ```
+
+    Here 'ulimit -t 20' interrupts the model run if it takes more than 20 sec.
+    Alternatively 'ulimit -v 100000' would trigger interruption if the model uses more than 100Mb.
+4. Make an executable shell script 'bisect.sh' containing:
+
+    ```shell
+    #/bin/bash
+    R --vanilla < bisect.R
+    ```
+
+5. Verify that the script fails now and that it worked e.g. 40 commits ago:
+
+    ```shell
+    git checkout master
+    ./bisect.sh
+    git checkout HEAD~40
+    ./bisect.sh
+    ```
+
+6. Now we can start bisecting:
+
+    ```shell
+    git bisect start
+    git bisect bad HEAD
+    git bisect good HEAD~40
+    git bisect run bisect.sh
+    ```
+
+   The first bad commit will be displayed.
