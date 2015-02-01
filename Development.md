@@ -77,10 +77,11 @@ To find the commit that caused the problem, we can apply 'git bisect'.
 6. Now we can start bisecting:
 
     ```shell
+    git checkout master
     git bisect start
     git bisect bad HEAD
     git bisect good HEAD~40
-    git bisect run bisect.sh
+    git bisect run ./bisect.sh
     ```
 
    The first bad commit will be displayed.
