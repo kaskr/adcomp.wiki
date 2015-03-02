@@ -20,4 +20,5 @@ Links to other wikipages
 * [Papers-using-TMB](Papers-using-TMB)
 * [Tutorial](Tutorial)
 
- 
+Links to related tools 
+* Python Model Builder [PyMB](https://github.com/kforeman/PyMB)
