@@ -1,6 +1,6 @@
 List of papers that uses TMB (first come, first served):
 
-* Thorson, J., Ianelli, J., Munch, S., Ono, K.‡, and Spencer, P. In press.  Spatial delay-difference models for estimating spatiotemporal variation in juvenile production and population abundance.  Canadian Journal of Fisheries and Aquatic Sciences
+* Thorson, J., Ianelli, J., Munch, S., Ono, K., and Spencer, P. In press.  Spatial delay-difference models for estimating spatiotemporal variation in juvenile production and population abundance.  Canadian Journal of Fisheries and Aquatic Sciences
 * James T. Thorson, Hans Skaug, Kasper Kristensen, Andrew O. Shelton, Eric J. Ward, John Harms, Jim Benante. 2015.  The importance of spatial models for estimating the strength of density dependence. Ecology. 96:1202–1212.  http://www.esajournals.org/doi/abs/10.1890/14-0739.1
 * James T. Thorson, Andrew O. Shelton, Eric J. Ward, and Hans Skaug. 2015. Geostatistical delta-generalized linear mixed models improve precision for estimated abundance indices for West Coast groundfishes. ICES Journal of Marine Science. 72 (5): 1297-1310. http://icesjms.oxfordjournals.org/content/72/5/1297.abstract?etoc
 * Thorson, J.  Skaug, H., Shelton, A.O., Kristensen, K., and Scheuerell, M.  In press.  Spatial factor analysis: a new tool estimating multispecies spatial distributions and correlated distributions among species.  Methods in Ecology and Evolution
