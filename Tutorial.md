@@ -18,7 +18,7 @@ Type objective_function<Type>::operator() ()
   PARAMETER(sigma);                               //                 
 
   Type f;                                         // Declare the "objective function" (neg. log. likelihood)
-  f = -sum(dnorm(x,mu,sigma,1));                  // Use R-style call to normal density
+  f = -sum(dnorm(x,mu,sigma,true));               // Use R-style call to normal density
 
   return f;
 }
