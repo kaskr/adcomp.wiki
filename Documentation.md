@@ -5,7 +5,7 @@ The TMB documentation consists of three parts:
 * **C++ functions** 
   * Referred to as API. Docs are generated directly from source code using Doxygen.
   * You need to manually run doxygen to build the docs (see main readme file). 
-  * There exists a precompiled version of the docs: [C++ function documentation (API)](http://kaskr.github.io/adcomp), but this will not always contain the latest changes to the source code.
+  * There exists a precompiled version of the docs: [C++ function documentation (API)](http://kaskr.github.io/adcomp) corresponding to the most recent TMB version on CRAN.
   * [Things you should NOT do in TMB](Things-you-should-NOT-do-in-TMB)
 * **Example collection** When you download TMB from github (by cloning or getting the zip file) you automatically get a large collection of [examples](https://github.com/kaskr/adcomp/tree/master/tmb_examples).
   * Examples are placed in the folder `tmb_examples`.
