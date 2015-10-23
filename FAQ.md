@@ -4,7 +4,7 @@ Question in bold, answer in normal font. Short items only (2-3 lines).
 
 ### For beginners
 * **What is TMB?** An R package based on AD (Automatic differentiation) for fitting latent variable models in statistics.
-* **What can TMB do that R, ADMB and/or INLA cannot? Why should I invest in learning TMB?**? TMB is strongly inspired by ADMB, but is faster for latent variable models and has better functionality for GMRF models. TMB do not directly provide Bayesian inference, but frequentist style empirical Bayes, but is more
+* **What can TMB do that R, ADMB and/or INLA cannot? Why should I invest in learning TMB?**? TMB is strongly inspired by ADMB, but is faster for latent variable models and has better functionality for GMRF models. TMB does not directly provide Bayesian inference, but frequentist style empirical Bayes, using more
 flexible in model formulation than R-INLA.
 * **How do I teach myself TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Courses will be announced as News (under github issues).
 * **Where can I find good examples and documentation of TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Then look through the examples that comes with TMB. 
