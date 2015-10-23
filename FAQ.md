@@ -23,9 +23,6 @@ There is a brief C++ tutorial in the [C++ API](https://github.com/kaskr/adcomp/w
 ### Documentation
 * **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in CppAD. General rule: basic mathematical functions are in CppAD, while probability stuff is part in TMB.
 
-### R interface
-* 
-
 ### C++ 
 * **How do I create a new vector from a subset of a vector? E.g., in R I would write `y=x[3:5]`.**
 In C++, you could write `vector<Type> y=x.segment(2,3);` The `segment` function and other handy operations are documented in the [Eigen quick reference guide](http://eigen.tuxfamily.org/dox/group__QuickRefPage.html).
