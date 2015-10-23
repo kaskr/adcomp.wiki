@@ -18,7 +18,6 @@ There is a brief C++ tutorial in the [C++ API](https://github.com/kaskr/adcomp/w
 ### For ADMB users
 * **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluted `x`.
 * **Is there a ragged array?** On the R side a ragged array is list of vectors. See variable `raggedArray` in example `lr_test.R`
- 
 
 ### Documentation
 * **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in CppAD. General rule: basic mathematical functions are in CppAD, while probability stuff is part in TMB.
@@ -43,6 +42,6 @@ Further, in complex hierarchical models, different model components may
 require their own set of diagnostics. Hence, it is hard to construct general
 diagnostics techniques in TMB. Examples of special cases may be added in the future.
  
-
-### Other issues
-* 
+### Install and configure
+* **Why can I not build and run models in Windows, having installed TMB from CRAN?**
+TMB on Windows requires [Rtools](https://cran.r-project.org/bin/windows/Rtools/). The PATH environment variable should point to the Rtools 'make' and 'gcc', and no other instances of 'make' or 'gcc'.
