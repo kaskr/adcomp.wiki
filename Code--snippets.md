@@ -32,4 +32,23 @@ obj$report() ## Also works.
 ```
 
 ***
+**Automatically modifying bounds for `nlminb/optim` when using `map`**
+```R
+# Set bounds for all parameter 
+L = list(a=3,b=-1,d=0.001,sigma=.0001)
+U = list(a=5,b=2, d=10, sigma=10)
+
+# List parameters that should be fixed in nlminb()
+map = list(a=factor(NA))
+#map=list()  # All parameters active
+
+# Remove inactive parameters from bounds
+member <- function(x,y) !is.na(match(x,y))
+L = unlist(L[!member(names(L),names(map))])
+U = unlist(U[!member(names(U),names(map))])
+
+obj <- MakeADFun(data=data,parameters = parameters,map=map)
+opt <- nlminb(obj$par,obj$fn,obj$gr,lower=L,upper=U)
+```
+***
 Next snippet...
