@@ -32,13 +32,13 @@ obj$report() ## Also works.
 ```
 
 ***
-**Automatically modifying bounds for `nlminb/optim` when using `map`**
+**Automatically modifying parameter bounds when using `map`**
 ```R
 # Set bounds for all parameter 
 L = list(a=3,b=-1,d=0.001,sigma=.0001)
 U = list(a=5,b=2, d=10, sigma=10)
 
-# List parameters that should be fixed in nlminb()
+# List parameters that should be fixed in nlminb() or optim()
 map = list(a=factor(NA))
 #map=list()  # All parameters active
 
