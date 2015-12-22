@@ -33,6 +33,9 @@ obj$report() ## Also works.
 
 ***
 **Automatically modifying parameter bounds when using `map`**
+During model development it is convenient to turn parameters on/off
+with `map`. Here is how to automatically modify upper and lower
+bounds for nlminb() or optim():
 ```R
 # Set bounds for all parameter 
 L = list(a=3,b=-1,d=0.001,sigma=.0001)
