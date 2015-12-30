@@ -60,14 +60,14 @@ We start an R session and generate data
  n = 100
  x = rnorm(n=n,mean=0,sd=1)          # Generate data
 ```
-We next compile and links the C++ function (which we have put in the file "tutorial.cpp")
+We next compile and link the C++ function (which we have put in the file "tutorial.cpp")
 ```R
  library(TMB)                          
  compile("tutorial.cpp")               # Compile the C++ file
  dyn.load(dynlib("tutorial"))               # Dynamically link the C++ code
 ```
 
-We then constructs and R object (f) that represents our C++ function.
+We then construct an R object (f) that represents our C++ function.
 ```R
  f = MakeADFun(data=list(x=x),parameters=list(mu=0,sigma=1))
 ```
