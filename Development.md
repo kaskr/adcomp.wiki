@@ -15,8 +15,43 @@ Conventions
 * Text files should have Unix line endings. Check with `file` command from command line that output looks like e.g. `sdv_multi.cpp: ASCII C program text` without `CR+LF`.
 * Text files should not be executable.
 
-### Description of branches
-Describe the branches you work on here...
+### Recommended workflow (fork and pull request)
+* Let your own master branch be an exact copy of the official master
+  branch:
+
+  ```git remote add official https://github.com/kaskr/adcomp.git```
+
+  Synchronize frequently:
+
+  ```
+  git checkout master
+  git pull official master
+  ```
+
+* Never commit directly to your master. Work on a local branch and
+  send pull requests only for the local branch:
+
+  ```git checkout -b local_branch```
+
+  Do work, commit and push to you github account:
+
+  ```git push origin local_branch```
+
+  Send pull request for 'local_branch'.
+* Once your pull request is accepted, synchronize the master branch:
+
+  ```
+  git checkout master
+  git pull official master
+  ```
+
+  And delete you local branch
+
+  ```git branch -d local_branch```
+
+  Remember to delete it on github:
+
+  ```git push origin --delete local_branch```
 
 ### Distributing code
 Probably the easiest way to distribute TMB code is to use R's package functionality. You can get a test package working following these steps:
