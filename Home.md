@@ -12,6 +12,7 @@ TMB (Template Model Builder) is an R package for fitting statistical latent vari
 * Pre and post-processing of data done in R.
 * TMB is based on state-of-the art software: [CppAD](http://www.coin-or.org/CppAD/), [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page), ...
 * A beginner's template listing some common functions and specifications can be seen at [template.cpp](https://github.com/kaskr/adcomp/blob/master/TMB/inst/template.cpp)
+* The "Application Programmers Interface" of TMB is at [function reference](http://kaskr.github.io/adcomp/)
 
 Links to other wikipages
 * [Code--snippets](Code--snippets)
