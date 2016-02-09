@@ -11,6 +11,7 @@ TMB (Template Model Builder) is an R package for fitting statistical latent vari
 * Standard deviations of any parameter, or derived parameter, obtained by the ['delta method'](http://en.wikipedia.org/wiki/Delta_method).
 * Pre and post-processing of data done in R.
 * TMB is based on state-of-the art software: [CppAD](http://www.coin-or.org/CppAD/), [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page), ...
+* A beginner's template listing some common functions and specifications can be seen at [template.cpp](https://github.com/kaskr/adcomp/blob/master/TMB/inst/template.cpp)
 
 Links to other wikipages
 * [Code--snippets](Code--snippets)
