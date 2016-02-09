@@ -5,7 +5,7 @@ Place your useful code snippets here for the benefit of others.
 
 
 ***
-**Element-wise product of matrices**. Remember that m1*m1 is a linear algebra matrix multiplication.
+**Element-wise product of matrices**. Remember that m1*m1 is a linear algebra matrix multiplication. To do element-wise add ".array()" to it.
 
 ```c++
 matrix<double> m1(2,2);
