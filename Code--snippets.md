@@ -55,4 +55,15 @@ obj <- MakeADFun(data=data,parameters = parameters,map=map)
 opt <- nlminb(obj$par,obj$fn,obj$gr,lower=L,upper=U)
 ```
 ***
+
+Convert estimates and SE from tabular to list format
+```R
+pl <- model$env$parList()
+jointrep <- sdreport(model, getJointPrecision=TRUE)
+allsd <- sqrt(diag(solve(jointrep$jointPrecision)))
+plsd <- model$env$parList(par=allsd)
+```
+This becomes useful when we work with larger models (this snippet is shamelessly snatched from Anders Nielsen)
+
+***
 Next snippet...
