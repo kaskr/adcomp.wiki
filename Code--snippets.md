@@ -66,4 +66,9 @@ plsd <- model$env$parList(par=allsd)
 This becomes useful when we work with larger models (this snippet is shamelessly snatched from Anders Nielsen)
 
 ***
+The above failed however, the following gave correlation matrix:
+cov2cor(jointrep$cov.fixed)
+
+***
+
 Next snippet...
