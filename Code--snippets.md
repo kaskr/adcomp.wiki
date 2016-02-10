@@ -3,6 +3,20 @@ Place your useful code snippets here for the benefit of others.
 * Techniques that need highlighting even if they are in the docs already
 * Snippets may later migrate into documentation
 
+***
+** Ensuring function remains positive. (stolen from DF and ADMB manual with shame!!!)
+```c++
+template<class Type>
+Type posfun(Type x, Type eps, Type &pen)
+{
+  if ( x >= eps ){
+    return x;
+  } else {
+    pen += Type(0.01) * pow(x-eps,2);
+    return eps/(Type(2.0)-x/eps);
+  }
+}
+```
 
 ***
 **Element-wise product of matrices**. Remember that m1*m1 is a linear algebra matrix multiplication. To do element-wise add ".array()" to it.
