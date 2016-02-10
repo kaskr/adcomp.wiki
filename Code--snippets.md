@@ -4,7 +4,7 @@ Place your useful code snippets here for the benefit of others.
 * Snippets may later migrate into documentation
 
 ***
-** Ensuring function remains positive. (stolen from DF and ADMB manual with shame!!!)
+**Ensuring function remains positive** (stolen from DF and ADMB manual with shame!!!)
 ```c++
 template<class Type>
 Type posfun(Type x, Type eps, Type &pen)
