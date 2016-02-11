@@ -96,14 +96,16 @@ https://github.com/James-Thorson/TMB_experiments/blob/master/windows_debugger/wi
 In essence, the R debugger requires creating an R script, with the same name as the CPP file, where running the R script in an empty R terminal results in the TMB crash.  By running such an R script in the "gdbsource" function, you can determine the line number of the CPP file that is responsible for the crash.
 
 ***
-**Visualize sparse Hessian
+**Visualize sparse Hessian**
+
 Visualize the sparseness of the Hessian (for a random-effects model):
 ```R
 model$env$spHess(random=TRUE)
 ```
 
 ***
-**Evaluate model (mceval)
+**Evaluate model (mceval)**
+
 Evaluate reported model predictions using any parameter values, e.g., current biomass from MCMC draws:
 ```R
 model$report(mcmc.out[1,])
