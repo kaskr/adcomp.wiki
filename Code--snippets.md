@@ -111,4 +111,12 @@ Evaluate reported model predictions using any parameter values, e.g., current bi
 model$report(mcmc.out[1,])
 ```
 
+***
+** See what DLLs are loaded
+This is presumably helpful for the forgetful among us...
+```R
+TMB:::getUserDLL()
+```
+***
+
 Next snippet...
