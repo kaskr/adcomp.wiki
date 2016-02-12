@@ -112,7 +112,7 @@ model$report(mcmc.out[1,])
 ```
 
 ***
-** See what DLLs are loaded**
+** See what DLLs are loaded ** 
 This is presumably helpful for the forgetful among us...
 ```R
 TMB:::getUserDLL()
