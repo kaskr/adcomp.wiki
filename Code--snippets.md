@@ -4,17 +4,12 @@ Place your useful code snippets here for the benefit of others.
 * Snippets may later migrate into documentation
 
 ***
-**Ensuring function remains positive** (stolen from DF and ADMB manual with shame!!!)
+**Ensuring function remains positive** (stolen from DF and ADMB manual with shame!!! - and modified such that branching is being taped, see also [Things you should NOT do in TMB](Things-you-should-NOT-do-in-TMB))
 ```c++
 template<class Type>
-Type posfun(Type x, Type eps, Type &pen)
-{
-  if ( x >= eps ){
-    return x;
-  } else {
-    pen += Type(0.01) * pow(x-eps,2);
-    return eps/(Type(2.0)-x/eps);
-  }
+Type posfun(Type x, Type eps, Type &pen){
+  pen += CppAD::CondExpLt(x, eps, Type(0.01) * pow(x-eps,2), Type(0));
+  return CppAD::CondExpGe(x, eps, x, eps/(Type(2)-x/eps));
 }
 ```
 
