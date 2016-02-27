@@ -56,21 +56,11 @@ Developers without write access to the adcomp repository can contribute with cod
 ### Distributing code
 Probably the easiest way to distribute TMB code is to use R's package functionality. You can get a test package working following these steps:
 
-*  `package.skeleton("mypkg")`
+* ```package.skeleton("mypkg")```
 * Copy model.cpp to mypkg/src
-* Add
-`      Depends: TMB`
-      `LinkingTo: TMB`
-to file mypkg/DESCRIPTION to ensure that TMB is loaded when mypkg is loaded, and that the TMB source code is found when compiling mypkg.
-
-* Create a file mypkg/R/zzz.R with
-`.onLoad <- function(lib, pkg) {`
-    `cat("Loading compiled code...\n")`
-    `library.dynam("mypkg", pkg, lib)`
-`}`
-to ensure that the compiled code is loaded when you load the package.
-
-* Pass `DLL="mypkg"` to all `MakeADFun` calls.
+* Add `Depends: TMB` `LinkingTo: TMB, RcppEigen` to the file `mypkg/DESCRIPTION` to ensure that TMB is loaded when mypkg is loaded, and that the TMB source code is found when compiling mypkg.
+* Add `useDynLib(mypkg)` to the file `mypkg/NAMESPACE` to ensure that the compiled code is loaded when you load the package.
+* Pass ```DLL="mypkg"``` to all ```MakeADFun``` calls.
 
 ### Locating regressions and bugs
 Suppose you update TMB and suddenly your model runs slow or has other issues.
