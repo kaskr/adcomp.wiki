@@ -62,6 +62,10 @@ Probably the easiest way to distribute TMB code is to use R's package functional
 * Add `useDynLib(mypkg)` to the file `mypkg/NAMESPACE` to ensure that the compiled code is loaded when you load the package.
 * Pass ```DLL="mypkg"``` to all ```MakeADFun``` calls.
 
+Other notes:
+
+* While developing you can add a file `mypkg/src/Makevars` with compiler and preprocessor flags - see [the relevant section in the R Extensions manual](https://cran.r-project.org/doc/manuals/r-release/R-exts.html#Using-Makevars) ; `PKG_CXXFLAGS="-O0 -g"` can be used for debugging.
+
 ### Locating regressions and bugs
 Suppose you update TMB and suddenly your model runs slow or has other issues.
 To find the commit that caused the problem, we can apply 'git bisect'.
