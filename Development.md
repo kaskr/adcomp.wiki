@@ -53,6 +53,27 @@ Developers without write access to the adcomp repository can contribute with cod
 * Text files should have Unix line endings. Check with `file` command from command line that output looks like e.g. `sdv_multi.cpp: ASCII C program text` without `CR+LF`.
 * Text files should not be executable.
 
+### Code formatting
+Automated code formatting is recommended for new files
+* For internal C++ use
+
+  ```bash
+  clang-format-3.6 -i -style="{BasedOnStyle: Google, Standard: Cpp03}" file.cpp
+  ```
+
+* For C++ model templates use
+
+  ```bash
+  clang-format-3.6 -i -style="{BasedOnStyle: Google, Standard: Cpp03, BreakBeforeBraces: Linux}" file.cpp
+  ```
+
+* For R code use
+
+  ```R
+  library(formatR)
+  tidy_source("file.R", arrow=TRUE)
+  ```
+
 ### Distributing code
 Probably the easiest way to distribute TMB code is to use R's package functionality. You can get a test package working following these steps:
 
