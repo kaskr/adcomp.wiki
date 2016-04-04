@@ -5,5 +5,5 @@ List of papers that uses TMB (first come, first served):
 * James T. Thorson, Andrew O. Shelton, Eric J. Ward, and Hans Skaug. 2015. Geostatistical delta-generalized linear mixed models improve precision for estimated abundance indices for West Coast groundfishes. ICES Journal of Marine Science. 72 (5): 1297-1310. http://icesjms.oxfordjournals.org/content/72/5/1297.abstract?etoc
 * Thorson, J.  Skaug, H., Shelton, A.O., Kristensen, K., and Scheuerell, M.  In press.  Spatial factor analysis: a new tool estimating multispecies spatial distributions and correlated distributions among species.  Methods in Ecology and Evolution
 * Thorson, J.  2015.  Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for Northeast Pacific groundfishes.  Mar. Ecol. Progress Series. 526:101-112.  http://www.int-res.com/abstracts/meps/v526/p101-112/
-* Kristensen, K., Nielsen, A., Berg, C.W., Skaug, H.J., Bell, B. 2015,
-TMB: Automatic Differentiation and Laplace Approximation [http://arxiv.org/abs/1509.00660](http://arxiv.org/abs/1509.00660)
+* Kristensen, K., Nielsen, A., Berg, C.W., Skaug, H.J., Bell, B. 2016,
+TMB: Automatic Differentiation and Laplace Approximation https://www.jstatsoft.org/article/view/v070i05
