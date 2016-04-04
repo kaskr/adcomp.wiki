@@ -8,8 +8,7 @@ Question in bold, answer in normal font. Short items only (2-3 lines).
 flexible in model formulation than R-INLA.
 * **How do I teach myself TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Courses will be announced as News (under github issues).
 * **Where can I find good examples and documentation of TMB?** Start by reading the [Tutorial](https://github.com/kaskr/adcomp/wiki/Tutorial). Then look through the examples that comes with TMB. 
-* **I'm ready to publish! How do I cite TMB?** Run the following command in R for details:
-`citation("TMB")`
+* **I'm ready to publish! [How do I cite TMB?](https://cran.r-project.org/web/packages/TMB/citation.html)**
 
 ### For R users
 * **Is it necessary with a deep knowledge of C++?** No, the C++ code you write looks very much like R.
