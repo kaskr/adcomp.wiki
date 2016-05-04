@@ -115,4 +115,23 @@ TMB:::getUserDLL()
 ```
 ***
 
+***
+**RStudio: jump directly to line with compilation error**
+
+It is possible (under Windows at least) to have R studio
+jump directly to the line in the .cpp file with the first
+compilation error.
+
+Setup: Add the location of "TMB\include" to CXXFLAGS in your Makevars file,
+as in:
+```
+CXXFLAGS = -O2 $(DEBUGFLAG) -mtune=core2 -I"D:\Programmer\R\R-3.2.4revised\library\TMB\include"
+```
+
+RStudio: Open your .cpp file, mark the "Source on Save" field, and save the file.
+This will compile the file and jump to the first error.
+
+Warning: this is very experimental (only tested on Windows; add info
+about other operating systems), but is useful!
+
 Next snippet...
