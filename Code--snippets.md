@@ -132,7 +132,32 @@ This will compile and jump to the first error.
 
 Warning: this is very experimental (only tested on Windows; please report status for 
 other other operating systems). 
+***
 
+**RStudio integration**
+
+The following *experimental* code integrates TMB with Rstudio (alternative to previous snippet).
+Can be placed in ```~/.Rprofile``` to run on startup:
+```r
+## Rstudio handle compilation errors:
+.GlobalEnv$compile <- function(file,...) {
+  ## Re-direct compiler output to cpp error stream
+  .Call(as.environment("tools:rstudio")$.rs.routines$rs_sourceCppOnBuild,
+      file, FALSE, FALSE) ## file, fromCode, showOutput
+  status <- try( TMB:::compile(file, ...) )
+  succeeded <- (status == 0)
+  ## Analyze output
+  .Call(as.environment("tools:rstudio")$.rs.routines$rs_sourceCppOnBuildComplete,
+        succeeded, "")
+  if(!succeeded) stop("Compilation failed")
+  status
+}
+## Bind 'sourceCpp' button to TMB compile
+library(Rcpp)
+env <- asNamespace("Rcpp")
+unlockBinding("sourceCpp", env)
+env$sourceCpp <- .GlobalEnv$compile
+```
 ***
 
 Next snippet...
