@@ -139,15 +139,18 @@ other other operating systems).
 The following *experimental* code integrates TMB with Rstudio (alternative to previous snippet).
 Can be placed in ```~/.Rprofile``` to run on startup:
 ```r
-setHook(packageEvent("TMB", "attach"),
+setHook(packageEvent("TMB", "onLoad"),
         function(...) {
             if("tools:rstudio" %in% search()) {
+                tmb.env <- asNamespace("TMB")
+                compile.orig <- tmb.env$compile
+                unlockBinding("compile", tmb.env)
                 ## Rstudio handle compilation errors:
                 rs.env <- as.environment("tools:rstudio")
-                .GlobalEnv$compile <- function(file,...) {
+                tmb.env$compile <- function(file,...) {
                     .Call(rs.env$.rs.routines$rs_sourceCppOnBuild,
                           file, FALSE, FALSE)
-                    status <- try( TMB:::compile(file, ...) )
+                    status <- try( compile.orig(file, ...) )
                     succeeded <- (status == 0)
                     .Call(rs.env$.rs.routines$rs_sourceCppOnBuildComplete,
                           succeeded, "")
@@ -155,9 +158,9 @@ setHook(packageEvent("TMB", "attach"),
                     status
                 }
                 ## Bind 'sourceCpp' button to TMB compile
-                rcppenv <- asNamespace("Rcpp")
-                unlockBinding("sourceCpp", rcppenv)
-                rcppenv$sourceCpp <- .GlobalEnv$compile
+                rcpp.env <- asNamespace("Rcpp")
+                unlockBinding("sourceCpp", rcpp.env)
+                rcpp.env$sourceCpp <- tmb.env$compile
             }
         } )
 ```
