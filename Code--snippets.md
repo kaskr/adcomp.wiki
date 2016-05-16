@@ -136,7 +136,7 @@ other other operating systems).
 
 **RStudio integration**
 
-The following *experimental* code integrates TMB with Rstudio (alternative to previous snippet).
+The following *experimental* code integrates TMB with Rstudio (fairly recent version required).
 Can be placed in ```~/.Rprofile``` to run on startup:
 ```r
 setHook(packageEvent("TMB", "onLoad"),
@@ -164,6 +164,13 @@ setHook(packageEvent("TMB", "onLoad"),
             }
         } )
 ```
+What works:
+- Tested in Linux and Windows with RStudio version 0.99.902.
+- 'sourceCpp' button works and error messages are displayed nicely in separate window (however note that ```getwd()``` must be the containing folder of the cpp file).
+- Works in conjunction with ```precompile()```.
+- Also works in conjunction with add-on package 'TMBdebug'.
+- No side effects if not running RStudio or not running TMB.
+
 ***
 
 Next snippet...
