@@ -118,6 +118,7 @@ TMB:::getUserDLL()
 **RStudio: jump directly to line with the first compilation error**
 
 * Setup: see "RStudio integration" below.
+* It is recommended to have run ```precompile()```  to speed up compilation.
 
 In RStudio:
 * Load TMB: ```library(TMB)``` in the R console
