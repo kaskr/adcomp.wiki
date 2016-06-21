@@ -11,6 +11,7 @@ Environmental and Ecological Statistics. In press. http://link.springer.com/arti
 * Kristensen, K., Nielsen, A., Berg, C.W., Skaug, H.J., Bell, B. 2016,
 TMB: Automatic Differentiation and Laplace Approximation https://www.jstatsoft.org/article/view/v070i05
 * Cadigan, N.G. 2016. A state-space stock assessment model for northern cod, including under-reported catches and variable natural mortality rates." Canadian Journal of Fisheries and Aquatic Sciences 73(2), 296-308
+* Webber, D.N., and Thorson, J.T. 2016. Variation in growth among individuals and over time: A case study and simulation experiment involving tagged Antarctic toothfish. Fish. Res. 180: 67–76. doi:10.1016/j.fishres.2015.08.016.
 
 ### 2015
 * Thorson, J.T., Ianelli, J.N., Munch, S.B., Ono, K., and Spencer, P.D. 2015. Spatial delay-difference models for estimating spatiotemporal variation in juvenile production and population abundance. Can. J. Fish. Aquat. Sci. 72(12): 1897–1915. doi:10.1139/cjfas-2014-0543.
