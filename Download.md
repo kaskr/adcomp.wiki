@@ -1,3 +1,6 @@
+# CRAN (all platforms)
+In R type:
+```install.packages("TMB")```
 # Windows
 
 1. Download and unzip the folder [adcomp-master](https://github.com/kaskr/adcomp/archive/master.zip)
