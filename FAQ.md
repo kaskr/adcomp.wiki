@@ -30,8 +30,7 @@ In C++, you could write `vector<Type> y=x.segment(2,3);` The `segment` function 
      "R style probability distributions" in the 
      [C++ API](https://github.com/kaskr/adcomp/wiki/Documentation) 
 * **How do I choose betweeen models fitted with TMB?** 
-An R function to extract the AIC from an optimized (with `nlminb`) model is 
-`TMBAIC=function(opt){2*length(opt[["par"]])+2*opt[["objective"]]}`
+An R function 'AICTMB' to extract the AIC from an optimized model is provided in the 'TMBhelper' contributed package, with download instructions [here](https://github.com/kaskr/TMB_contrib_R/)
 For an example of how to do likelihood ratio test look at the example `lr_test.cpp`.
 * **Is it possible to extract a DIC value ?** There is no special support
 for doing this in TMB.
