@@ -84,11 +84,12 @@ For windows machines, debugging has previously caused the R terminal to crash.  
 
 https://github.com/James-Thorson/TMB_experiments/blob/master/windows_debugger/problem.R
 
-However, the gdbsource function can identify the line number of the CPP file, as demonstrated in the file:
+However, the gdbsource function can be used to identify the line number of the CPP file, by loading the `MBdebug` package:
 
-https://github.com/James-Thorson/TMB_experiments/blob/master/windows_debugger/windows_debugger.R
-
-In essence, the R debugger requires creating an R script, with the same name as the CPP file, where running the R script in an empty R terminal results in the TMB crash.  By running such an R script in the "gdbsource" function, you can determine the line number of the CPP file that is responsible for the crash.
+```R
+devtools::install_github("kaskr/TMB_contrib_R/TMBdebug")
+library( TMBdebug )
+```
 
 ***
 **Visualize sparse Hessian**
