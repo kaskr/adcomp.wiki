@@ -84,7 +84,7 @@ For windows machines, debugging has previously caused the R terminal to crash.  
 
 https://github.com/James-Thorson/TMB_experiments/blob/master/windows_debugger/problem.R
 
-However, the gdbsource function can be used to identify the line number of the CPP file, by loading the `MBdebug` package:
+However, the gdbsource function can be used to identify the line number of the CPP file, by loading the `TMBdebug` package:
 
 ```R
 devtools::install_github("kaskr/TMB_contrib_R/TMBdebug")
