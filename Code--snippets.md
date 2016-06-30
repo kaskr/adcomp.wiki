@@ -62,6 +62,22 @@ U = unlist(U[!member(names(U),names(map))])
 
 obj <- MakeADFun(data=data,parameters = parameters,map=map)
 opt <- nlminb(obj$par,obj$fn,obj$gr,lower=L,upper=U)
+
+# Or more simply:
+# Set bounds for all parameter
+L = c(a=3,b=-1,d=0.001,sigma=.0001)
+U = c(a=5,b=2, d=10, sigma=10)
+
+# List parameters that should be fixed in nlminb() or optim()
+map = list(a=factor(NA), d=factor(NA))
+#map=list()  # All parameters active
+
+# Remove inactive parameters from bounds
+(L <- L[-match(names(map), names(U))])
+(U <- U[-match(names(map), names(U))])
+
+obj <- MakeADFun(data=data,parameters = parameters,map=map)
+opt <- nlminb(obj$par,obj$fn,obj$gr,lower=L,upper=U)
 ```
 ***
 
