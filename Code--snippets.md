@@ -73,7 +73,7 @@ map = list(a=factor(NA), d=factor(NA))
 #map=list()  # All parameters active
 
 # Remove inactive parameters from bounds
-(L <- L[-match(names(map), names(U))])
+(L <- L[-match(names(map), names(L))])
 (U <- U[-match(names(map), names(U))])
 
 obj <- MakeADFun(data=data,parameters = parameters,map=map)
