@@ -1,6 +1,7 @@
 List of papers that uses TMB (first come, first served):
 
 ### In press
+* Wang, S., Cadigan, N.G., and Benoît, H. 2016. Inference about regression parameters using highly stratified survey count data with over-dispersion and repeated measurements. Journal of Applied Statistics. In Press.  http://www.tandfonline.com/doi/full/10.1080/02664763.2016.1191622
 * C. Konrad, N.G. Cadigan, and J. Brattey. 2016. Reporting rate of tagging experiments for cod (Gadus morhua). 
 Environmental and Ecological Statistics. In press. http://link.springer.com/article/10.1007/s10651-016-0344-0?wt_mc=internal.event.1.SEM.ArticleAuthorOnlineFirst
 * Thorson, J.T., Fonner, R., Haltuch, M., Ono, K., and Winker, H. In press. Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Can. J. Fish. Aquat. Sci. doi:10.1139/cjfas-2015-0598.
