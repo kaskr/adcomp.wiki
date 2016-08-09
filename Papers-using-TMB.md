@@ -7,9 +7,9 @@ Environmental and Ecological Statistics. In press. http://link.springer.com/arti
 * Thorson, J.T., Fonner, R., Haltuch, M., Ono, K., and Winker, H. In press. Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Can. J. Fish. Aquat. Sci. doi:10.1139/cjfas-2015-0598.
 * Thorson, J.T., Ianelli, J.N., Larsen, E., Ries, L., Scheuerell, M.D., Szuwalski, C., and Zipkin, E. In press. Joint dynamic species distribution models: a tool for community ordination and spatiotemporal monitoring. Glob. Ecol. Biogeogr.
 * Thorson, J.T., Jannot, J.E., and Somers, K. In press. Using spatio-temporal models of population growth and movement to monitor overlap between human impacts and population density. J. Appl. Ecol.
-* Thorson, J.T., Pinsky, M.L., and Ward, E.J. In press. Model-based inference for estimating shifts in species distribution, area occupied and centre of gravity. Methods Ecol. Evol. doi:10.1111/2041-210X.12567.
 
 ### 2016
+* Thorson, J., Pinsky, M., and Ward, E.  2016.  Model-based inference for estimating shifts in species distribution, area occupied, and center of gravity.  Methods in Ecology and Evolution, 7(8): 990–1002.  DOI: 10.1111/2041-210X.12567.  http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12567/abstract?campaign=woletoc
 * Kristensen, K., Nielsen, A., Berg, C.W., Skaug, H.J., Bell, B. 2016,
 TMB: Automatic Differentiation and Laplace Approximation https://www.jstatsoft.org/article/view/v070i05
 * Cadigan, N.G. 2016. A state-space stock assessment model for northern cod, including under-reported catches and variable natural mortality rates." Canadian Journal of Fisheries and Aquatic Sciences 73(2), 296-308
