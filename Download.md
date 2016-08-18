@@ -2,6 +2,8 @@
 
 In R type: ```install.packages("TMB")```
 
+You will also need compiler tools. On Windows install the [Rtools](http://cran.r-project.org/bin/windows/Rtools/) matching your R-version.
+
 # Windows
 
 1. Download and unzip the folder [adcomp-master](https://github.com/kaskr/adcomp/archive/master.zip)
