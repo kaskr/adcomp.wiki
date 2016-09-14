@@ -12,7 +12,7 @@ flexible in model formulation than R-INLA.
 * **I'm ready to publish! [How do I cite TMB?](https://cran.r-project.org/web/packages/TMB/citation.html)**
 
 ### For R users
-* **Is it necessary to have a deep knowledge of C++?** No, but you do need some knowledge of C++. The C++ code you write looks very much like R but there are differences between R and C++ so you do need some knowledge of C++. Also, do not expect everything in R to work in C++. You will find differences like vector, matrices starting at 0 in C++ and R is much more forgiving about variable typing so make sure your variables for subscripts are integers. There is a brief C++ tutorial in the [C++ API](https://github.com/kaskr/adcomp/wiki/Documentation). 
+* **Is it necessary to have a deep knowledge of C++?** No, but you do need some knowledge of C++. The C++ code you write looks very much like R but there are differences between R and C++. Do not expect everything in R to work in C++. You will find differences like indexes for vectors, matrices and arrays starting at 0 in C++ rather than 1. Also, R is much more forgiving about variable typing so make sure your variables for subscripts are integers. There is a brief C++ tutorial in the [C++ API](https://github.com/kaskr/adcomp/wiki/Documentation). 
 
 ### For ADMB users
 * **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluated `x`.
