@@ -20,7 +20,7 @@ flexible in model formulation than R-INLA.
 * **Beware in converting ADMB TPL Files** If you are converting an ADMB TPL file to a .cpp file for TMB, use a different base name for the file (eg xx.TPL and xx_tmb.cpp). If you use the same base name and run ADMB, it will overwrite your TMB .cpp file.
 
 ### Documentation
-* **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in CppAD. General rule: basic mathematical functions are in CppAD, while probability stuff is part in TMB.
+* **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in TMB. General rule: basic mathematical functions are in CppAD, while probability stuff is part in TMB.
 
 ### C++ 
 * **How do I create a new vector from a subset of a vector? E.g., in R I would write `y=x[3:5]`.**
