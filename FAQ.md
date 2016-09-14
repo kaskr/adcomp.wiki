@@ -12,12 +12,12 @@ flexible in model formulation than R-INLA.
 * **I'm ready to publish! [How do I cite TMB?](https://cran.r-project.org/web/packages/TMB/citation.html)**
 
 ### For R users
-* **Is it necessary with a deep knowledge of C++?** No, the C++ code you write looks very much like R.
-There is a brief C++ tutorial in the [C++ API](https://github.com/kaskr/adcomp/wiki/Documentation).
+* **Is it necessary to have a deep knowledge of C++?** No, but you do need some knowledge of C++. The C++ code you write looks very much like R but there are differences between R and C++ so you do need some knowledge of C++. Also, do not expect everything in R to work in C++. You will find differences like vector, matrices starting at 0 in C++ and R is much more forgiving about variable typing so make sure your variables for subscripts are integers. There is a brief C++ tutorial in the [C++ API](https://github.com/kaskr/adcomp/wiki/Documentation). 
 
 ### For ADMB users
-* **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluted `x`.
+* **ADREPORT and REPORT** Equivalent to `sdreport_number` in ADMB, but with one important difference: you should invoke `ADREPORT(x)` after you have evaluated `x`.
 * **Is there a ragged array?** On the R side a ragged array is list of vectors. See variable `raggedArray` in example `lr_test.R`
+* **Beware in converting ADMB TPL Files** If you are converting an ADMB TPL file to a .cpp file for TMB use a different base name for the file (eg xx.TPL and xx_tmb.cpp) because if you forget and run ADMB it will overwrite your .cpp file if it has the same name.
 
 ### Documentation
 * **Why don't I find docs for standard functions like `sin` and `cos` in the C++ API?** These functions are part of [CppAD](http://www.coin-or.org/CppAD/Doc/doxydoc/html/index.html) and are not separately documented in CppAD. General rule: basic mathematical functions are in CppAD, while probability stuff is part in TMB.
