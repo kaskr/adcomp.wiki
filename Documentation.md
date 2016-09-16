@@ -10,4 +10,4 @@ The TMB documentation consists of three parts:
 * **Example collection** When you download TMB from github (by cloning or getting the zip file) you automatically get a large collection of [examples](https://github.com/kaskr/adcomp/tree/master/tmb_examples).
   * Examples are placed in the folder `tmb_examples`.
   * Each example has two parts: `.R` and `.cpp` file.
-  * To run the mvrw example, say, type in R:  `compile("mvrw.cpp")`;`source("mvrw.R")`.
+  * To run the mvrw example, say, type in R: `source("mvrw.R")`.
