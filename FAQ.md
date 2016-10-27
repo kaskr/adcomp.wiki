@@ -44,5 +44,16 @@ diagnostics techniques in TMB. Examples of special cases may be added in the fut
 ### Install and configure
 * **Why can I not build and run models in Windows, after installing TMB from CRAN?**
 TMB on Windows requires [Rtools](https://cran.r-project.org/bin/windows/Rtools/). The PATH environment variable should point to the Rtools 'make' and 'gcc', and no other instances of 'make' or 'gcc'.
+* **I installed TMB from CRAN and now I get this message on startup:**
+
+    ```
+    Warning message:
+    In checkMatrixPackageVersion() : Package version inconsistency detected.
+    TMB was built with Matrix version 1.2.7.1
+    Current Matrix version is 1.2.6
+    Please re-install 'TMB' from source or restore original 'Matrix' package
+    ```
+
+  This can be fixed by updating the Matrix package: `install.packages("Matrix")`.
 * **Can I reduce the size of binary model files (*.so) on Linux?**
 You can add ```SHLIB_CXXLD = $(CXX) -Wl,-s``` to Makevars see ```?TMB:::compile```.
