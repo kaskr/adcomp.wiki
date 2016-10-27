@@ -158,11 +158,11 @@ setHook(packageEvent("TMB", "onLoad"),
                 ## Rstudio handle compilation errors:
                 rs.env <- as.environment("tools:rstudio")
                 tmb.env$compile <- function(file,...) {
-                    .Call(rs.env$.rs.routines$rs_sourceCppOnBuild,
+                    .Call("rs_sourceCppOnBuild",
                           file, FALSE, FALSE)
                     status <- try( compile.orig(file, ...) )
                     succeeded <- (status == 0)
-                    .Call(rs.env$.rs.routines$rs_sourceCppOnBuildComplete,
+                    .Call("rs_sourceCppOnBuildComplete",
                           succeeded, "")
                     if(!succeeded) stop("Compilation failed")
                     status
@@ -175,11 +175,11 @@ setHook(packageEvent("TMB", "onLoad"),
         } )
 ```
 What works:
-- Tested in Linux and Windows with RStudio version 0.99.902.
-- 'sourceCpp' button works and error messages are displayed nicely in separate window (however note that ```getwd()``` must be the containing folder of the cpp file).
+- Tested in Linux and Windows with RStudio version 1.0.35.
+- 'sourceCpp' button works **after loading TMB**. Error messages are displayed nicely in separate window (however note that ```getwd()``` must be the containing folder of the cpp file).
 - Works in conjunction with ```precompile()```.
 - Also works in conjunction with add-on package 'TMBdebug'.
-- No side effects if not running RStudio or not running TMB.
+- No side effects if **not** running RStudio or **not** running TMB.
 
 ***
 
