@@ -17,6 +17,8 @@ TMB: Automatic Differentiation and Laplace Approximation https://www.jstatsoft.o
 * Cadigan, N.G. 2016. A state-space stock assessment model for northern cod, including under-reported catches and variable natural mortality rates." Canadian Journal of Fisheries and Aquatic Sciences 73(2), 296-308 (http://www.nrcresearchpress.com/doi/abs/10.1139/cjfas-2015-0047)
 * Webber, D.N., and Thorson, J.T. 2016. Variation in growth among individuals and over time: A case study and simulation experiment involving tagged Antarctic toothfish. Fish. Res. 180: 67–76. doi:10.1016/j.fishres.2015.08.016. (http://www.sciencedirect.com/science/article/pii/S016578361530062X)
 * Thorson, J.T., and Kristensen, K. 2016. Implementing a generic method for bias correction in statistical models using random effects, with spatial and population dynamics examples. Fish. Res. 175: 66–74. doi:10.1016/j.fishres.2015.11.016. (http://www.sciencedirect.com/science/article/pii/S0165783615301399)
+* Auger-Méthé, M., Field, C., Albertsen, C.M., Derocher, A.E., Lewis, M.A., Jonsen, I.D. and Mills Flemming, J. 2016. State-space model's dirty little secrets: even simple linear Gaussian models can have estimation problems. Scientific Reports 6:26677. doi: 10.1038/srep26677.
+(http://www.nature.com/articles/srep26677)
 
 ### 2015
 * Thorson, J.T., Ianelli, J.N., Munch, S.B., Ono, K., and Spencer, P.D. 2015. Spatial delay-difference models for estimating spatiotemporal variation in juvenile production and population abundance. Can. J. Fish. Aquat. Sci. 72(12): 1897–1915. doi:10.1139/cjfas-2014-0543. (http://www.nrcresearchpress.com/doi/abs/10.1139/cjfas-2014-0543)
