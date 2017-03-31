@@ -8,6 +8,11 @@ Environmental and Ecological Statistics. In press. http://link.springer.com/arti
 * Thorson, J.T., Fonner, R., Haltuch, M., Ono, K., and Winker, H. In press. Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Can. J. Fish. Aquat. Sci. doi:10.1139/cjfas-2015-0598. (http://www.nrcresearchpress.com/doi/abs/10.1139/cjfas-2015-0598)
 * Kai, Mikihiko, Thorson, J. T., Piner, Kevin, and Maunder, Mark N.  In press. Spatio-temporal variation in size-structured populations using fishery data: an application to shortfin mako (Isurus oxyrinchus) in the Pacific Ocean. Canadian Journal of Fisheries and Aquatic Sciences
 * Thorson, J., Munch, S, and Swain, D. In press. Identifying partial regulation in community dynamics using spatio-temporal models. Ecology. 
+* Albertsen, C. M., Nielsen, A., and Thygesen, U. H. In press. Choosing the observational likelihood in state-space stock assessment models. Canadian Journal of Fisheries and Aquatic Sciences. doi: [10.1139/cjfas-2015-0532](http://dx.doi.org/10.1139/cjfas-2015-0532)
+* Whoriskey, K., Auger-Méthé, M., Albertsen, C. M., Whoriskey, F. G., Binder, T. R., Krueger, C. C., and Flemming, J. M. In press. A Hidden Markov Movement Model for rapidly identifying behavioral states from animal tracks. Ecology and Evolution. doi: [10.1002/ece3.2795](http://dx.doi.org/10.1002/ece3.2795)
+
+### 2017
+* Auger-Méthé, M., Albertsen, C. M., Jonsen, I. D., Derocher, A. E., Lidgard, D. C., Studholme, K. R., Bowen, W. D., Crossin, G. T., and Flemming, J. M. 2017. Spatiotemporal modelling of marine movement data using Template Model Builder. Marine Ecology Progress Series 565:237-249. doi: [10.3354/meps12019](http://dx.doi.org/10.3354/meps12019)
 
 ### 2016
 * Thorson, J., Pinsky, M., and Ward, E.  2016.  Model-based inference for estimating shifts in species distribution, area occupied, and center of gravity.  Methods in Ecology and Evolution, 7(8): 990–1002.  DOI: 10.1111/2041-210X.12567.  (http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12567/abstract?campaign=woletoc)
@@ -29,4 +34,4 @@ TMB: Automatic Differentiation and Laplace Approximation https://www.jstatsoft.o
 * Thorson, J.T., Scheuerell, M.D., Shelton, A.O., See, K.E., Skaug, H.J., and Kristensen, K. 2015. Spatial factor analysis: a new tool for estimating joint species distributions and correlations in species range. Methods Ecol. Evol. 6(6): 627–637. doi:10.1111/2041-210X.12359. (http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12359/abstract)
 * Thorson, J.  2015.  Spatio-temporal variation in fish condition is not consistently explained by density, temperature, or season for Northeast Pacific groundfishes.  Mar. Ecol. Progress Series. 526:101-112.  http://www.int-res.com/abstracts/meps/v526/p101-112/
 * Albertsen, C. M., Whoriskey, K., Yurkowski, D., Nielsen, A., and Flemming, J. M. 2015. Fast fitting of non-Gaussian state-space models to animal movement data via Template Model Builder. Ecology 96(10):2598-2604. doi: [10.1890/14-2101.1](http://dx.doi.org/10.1890/14-2101.1)
-
+* Karlsen, J. D., Krag, L. A., Albertsen, C. M., and Frandsen, R. P. 2015. From Fishing to Fish Processing: Separation of Fish from Crustaceans in the Norway Lobster-Directed Multispecies Trawl Fishery Improves Seafood Quality. PLoS ONE 10(11):e0140864. doi: [10.1371/journal.pone.0140864](http://dx.doi.org/10.1371/journal.pone.0140864)
