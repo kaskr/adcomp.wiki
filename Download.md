@@ -24,3 +24,24 @@ library(TMB)
 ## precompile()
 runExample(all=TRUE)
 ```
+
+## Run the example suite
+
+To get the [full suite of examples](https://github.com/kaskr/adcomp/tree/master/tmb_examples) run:
+
+```R
+download.file("https://github.com/kaskr/adcomp/archive/master.zip", "adcomp-master.zip")
+unzip("adcomp-master.zip")
+```
+
+Change directory
+
+```R
+setwd("adcomp-master/tmb_examples")
+```
+
+and run e.g. the `sam` example by
+
+```R
+source("sam.R")
+```
