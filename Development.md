@@ -75,7 +75,7 @@ Automated code formatting is recommended for new files
   ```
 
 ### Distributing code
-Probably the easiest way to distribute TMB code is to use R's package functionality. You can get a test package working following these steps:
+Probably the easiest way to distribute TMB code is to use R's package functionality. You can get a test package working following these steps (with `mypkg` replaced by the name of your package):
 
 * ```package.skeleton("mypkg")```
 * Copy model.cpp to mypkg/src
@@ -88,6 +88,7 @@ Probably the easiest way to distribute TMB code is to use R's package functional
     #define TMB_LIB_INIT R_init_mypkg
     #include <TMB.hpp>
     ```
+* To avoid warnings such as `Found ‘_abort’, possibly from ‘abort’` use the CRAN version of TMB when checking the package.
 
 Other notes:
 
