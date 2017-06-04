@@ -82,7 +82,7 @@ Probably the easiest way to distribute TMB code is to use R's package functional
 * Add `Depends: TMB` `LinkingTo: TMB, RcppEigen` to the file `mypkg/DESCRIPTION` to ensure that TMB is loaded when mypkg is loaded, and that the TMB source code is found when compiling mypkg.
 * Add `useDynLib(mypkg)` to the file `mypkg/NAMESPACE` to ensure that the compiled code is loaded when you load the package.
 * Pass ```DLL="mypkg"``` to all ```MakeADFun``` calls.
-* Edit model.cpp to avoid CRAN notes:
+* Edit model.cpp to avoid CRAN warning `Found no calls to: ‘R_registerRoutines’, ‘R_useDynamicSymbols’`:
 
     ```{.cpp}
     #define TMB_LIB_INIT R_init_mypkg
