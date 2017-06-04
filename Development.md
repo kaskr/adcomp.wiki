@@ -90,6 +90,7 @@ Probably the easiest way to distribute TMB code is to use R's package functional
     ```
 * To avoid notes such as `Found ‘_ZSt4cout’, possibly from ‘std::cout’ (C++)` use the CRAN version of TMB when checking the package.
 * To avoid the warning `Found ‘_abort’, possibly from ‘abort’` make sure the preprocessor flag `-DTMB_SAFEBOUNDS` does not appear during compilation (if you use your own Makefile pass `safebounds=FALSE` to `compile`).
+* To avoid the warning `Found non-API call to R: ‘R_RunExitFinalizers’` make sure the preprocessor flag `-DTMB_SAFEUNLOAD` does not appear during compilation (if you use your own Makefile pass `safeunload=FALSE` to `compile`).
 
 Other notes:
 
