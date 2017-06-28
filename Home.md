@@ -21,6 +21,7 @@ Links to other wikipages
 * [FAQ](FAQ)
 * [Papers-using-TMB](Papers-using-TMB)
 * [Tutorial](Tutorial)
+* [User contributed C++ code](User-contributed-code)
 
 Links to related tools 
 * Python Model Builder [PyMB](https://github.com/kforeman/PyMB)
