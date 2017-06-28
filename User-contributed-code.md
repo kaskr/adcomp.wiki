@@ -7,6 +7,6 @@ You can make C++ code available to other TMB users via the (undocumented) `TMB::
 
 A simple example is available [here](https://github.com/kaskr/example_cpp).
 
-### List of packages (please add your package here)
+### List of packages (please add packages here)
 
-* [Package to do nothing](https://github.com/kaskr/example_cpp).
+* [Example package](https://github.com/kaskr/example_cpp).
