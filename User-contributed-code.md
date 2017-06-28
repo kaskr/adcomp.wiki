@@ -5,8 +5,8 @@ You can make C++ code available to other TMB users via the (undocumented) `TMB::
 * You can develop features on your own github account independent of the TMB source tree.
 * Your code changes become available immediately once you push them. Users do not have to update TMB to get your most recent changes.
 
-A simple example is available (here)[https://github.com/kaskr/example_cpp].
+A simple example is available [here](https://github.com/kaskr/example_cpp).
 
 ### List of packages (please add your package here)
 
-* (Package to do nothing)[https://github.com/kaskr/example_cpp].
+* [Package to do nothing](https://github.com/kaskr/example_cpp).
