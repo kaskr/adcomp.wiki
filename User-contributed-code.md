@@ -9,4 +9,7 @@ A simple example is available [here](https://github.com/kaskr/example_cpp).
 
 ### List of packages (please add packages here)
 
-* [Example package](https://github.com/kaskr/example_cpp).
+* [Bridge distributions](https://github.com/swihart/tmb_mrim). Install using
+   ```R
+   TMB:::install.contrib("https://github.com/swihart/tmb_mrim/archive/master.zip")
+   ```
