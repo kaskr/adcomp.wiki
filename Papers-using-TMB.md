@@ -15,6 +15,7 @@ Environmental and Ecological Statistics. In press. http://link.springer.com/arti
 * Auger-Méthé, M., Albertsen, C. M., Jonsen, I. D., Derocher, A. E., Lidgard, D. C., Studholme, K. R., Bowen, W. D., Crossin, G. T., and Flemming, J. M. 2017. Spatiotemporal modelling of marine movement data using Template Model Builder. Marine Ecology Progress Series 565:237-249. doi: [10.3354/meps12019](http://dx.doi.org/10.3354/meps12019)
 
 ### 2016
+* Berg, C. W., & Nielsen, A. 2016. Accounting for correlated observations in an age-based state-space stock assessment model. ICES Journal of Marine Science, 73(7), 1788-1797.
 * Thorson, J., Pinsky, M., and Ward, E.  2016.  Model-based inference for estimating shifts in species distribution, area occupied, and center of gravity.  Methods in Ecology and Evolution, 7(8): 990–1002.  DOI: 10.1111/2041-210X.12567.  (http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12567/abstract?campaign=woletoc)
 * Kristensen, K., Nielsen, A., Berg, C.W., Skaug, H.J., Bell, B. 2016,
 TMB: Automatic Differentiation and Laplace Approximation https://www.jstatsoft.org/article/view/v070i05
