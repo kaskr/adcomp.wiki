@@ -1,4 +1,4 @@
-The TMB documentation consists of three parts:
+The TMB documentation consists of several parts:
 * **R functions** are documented as an ordinary R package
   * You can type `help(MakeADFun)` in R to get help on a function.
   * You can build a [pdf file of all the R documentation](https://cran.r-project.org/web/packages/TMB/TMB.pdf) (see main readme file).
@@ -11,3 +11,4 @@ The TMB documentation consists of three parts:
   * Examples are placed in the folder `tmb_examples`.
   * Each example has two parts: `.R` and `.cpp` file.
   * To run the mvrw example, say, type in R: `source("mvrw.R")`.
+* **Book** [The comprehensive TMB documentation](http://kaskr.github.io/adcomp/_book/Tutorial.html). 
