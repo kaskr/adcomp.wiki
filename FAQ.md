@@ -56,5 +56,6 @@ TMB on Windows requires [Rtools](https://cran.r-project.org/bin/windows/Rtools/)
 
   This can be fixed by updating the Matrix package: `install.packages("Matrix")`.
 * **I updated TMB and now my old models no longer work.** Whenever installing or upgrading the TMB package be sure to remove old .o and .dll files. They are no longer compatible after upgrading. Then try compiling and running the model again.
+* **After updating R on Windows I can no longer compile TMB models.** You probably need to update Rtools to the version matching your new R version - see the [Rtoools compatibility table](https://cran.r-project.org/bin/windows/Rtools/).
 * **Can I reduce the size of binary model files (*.so) on Linux?**
 You can add ```SHLIB_CXXLD = $(CXX) -Wl,-s``` to Makevars see ```?TMB:::compile```.
