@@ -146,40 +146,15 @@ In RStudio:
 
 **RStudio integration**
 
-The following *experimental* code integrates TMB with Rstudio (fairly recent version required).
-Can be placed in ```~/.Rprofile``` to run on startup:
-```r
-setHook(packageEvent("TMB", "onLoad"),
-        function(...) {
-            if("tools:rstudio" %in% search()) {
-                tmb.env <- asNamespace("TMB")
-                compile.orig <- tmb.env$compile
-                unlockBinding("compile", tmb.env)
-                ## Rstudio handle compilation errors:
-                rs.env <- as.environment("tools:rstudio")
-                tmb.env$compile <- function(file,...) {
-                    .Call("rs_sourceCppOnBuild",
-                          file, FALSE, FALSE)
-                    status <- try( compile.orig(file, ...) )
-                    succeeded <- (status == 0)
-                    .Call("rs_sourceCppOnBuildComplete",
-                          succeeded, "")
-                    if(!succeeded) stop("Compilation failed")
-                    status
-                }
-                ## Bind 'sourceCpp' button to TMB compile
-                rcpp.env <- asNamespace("Rcpp")
-                unlockBinding("sourceCpp", rcpp.env)
-                rcpp.env$sourceCpp <- tmb.env$compile
-            }
-        } )
-```
+From TMB version 1.7.12 one can integrate TMB with Rstudio by `TMB:::setupRStudio()`. The integration is triggered *per session* by `library(TMB)`.
 What works:
 - Tested in Linux and Windows with RStudio version 1.0.35.
 - 'sourceCpp' button works **after loading TMB**. Error messages are displayed nicely in separate window (however note that ```getwd()``` must be the containing folder of the cpp file).
 - Works in conjunction with ```precompile()```.
 - Also works in conjunction with add-on package 'TMBdebug'.
 - No side effects if **not** running RStudio or **not** running TMB.
+- Static code analyzer works (C++ auto completion and on the fly error checking).
+- Snippet to quickly setup an initial model template (by typing 'tmb' in an empty R script).
 
 ***
 
