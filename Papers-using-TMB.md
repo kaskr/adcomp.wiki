@@ -13,6 +13,7 @@ Environmental and Ecological Statistics. In press. http://link.springer.com/arti
 
 ### 2017
 * Auger-Méthé, M., Albertsen, C. M., Jonsen, I. D., Derocher, A. E., Lidgard, D. C., Studholme, K. R., Bowen, W. D., Crossin, G. T., and Flemming, J. M. 2017. Spatiotemporal modelling of marine movement data using Template Model Builder. Marine Ecology Progress Series 565:237-249. doi: [10.3354/meps12019](http://dx.doi.org/10.3354/meps12019)
+* Brooks, M. E., Clements, C., Pemberton, J., and Ozgul, A. 2017. Estimation of Individual Growth Trajectories When Repeated Measures Are Missing. The American Naturalist 190(3): 377-388. https://doi.org/10.1086/692797
 
 ### 2016
 * Berg, C. W., & Nielsen, A. 2016. Accounting for correlated observations in an age-based state-space stock assessment model. ICES Journal of Marine Science, 73(7), 1788-1797.
