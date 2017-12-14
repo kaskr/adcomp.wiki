@@ -25,7 +25,11 @@ curl -O http://r.research.att.com/libs/gfortran-4.8.2-darwin13.tar.bz2
 sudo tar fvxz gfortran-4.8.2-darwin13.tar.bz2 -C /
 ```
 
-*FIXME: provide updated instructions*
+On High Sierra (Mac OS 10.13.1) it may be necessary to install command line developer tools by running the following code in a Terminal:
+```
+ xcode-select --install
+```
+
 
 ## Test the installation
 
