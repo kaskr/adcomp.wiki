@@ -22,6 +22,7 @@ Links to other wikipages
 * [Papers-using-TMB](Papers-using-TMB)
 * [Tutorial](Tutorial)
 * [User contributed C++ code](User-contributed-code)
+* [Windows installation notes](Windows-installation)
 
 Links to related tools 
 * Python Model Builder [PyMB](https://github.com/kforeman/PyMB)
