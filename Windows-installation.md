@@ -1,5 +1,7 @@
 # Installation of TMB on Windows
 
+(Instructions provided by Robert O'Boyle)
+
 1. Ensure that latest version of Rstudio, R & Rtools are installed and can be accessed through Rstudio
     1. If not, uninstall R & Rtools
     2. Check if Rtools folder exists and if so, delete
