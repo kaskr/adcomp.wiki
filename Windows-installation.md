@@ -54,4 +54,5 @@ To get `gdbsource` working you must
 
 * Put `fixwinpath()` at the top of your R script.
 * Remember to compile with `compile(file, "-O1 -g", DLLFLAGS="")`
+* If you are using a `precompile()` version of TMB further add `libtmb=FALSE` to the `compile` command.
 
