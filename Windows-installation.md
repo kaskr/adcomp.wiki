@@ -21,3 +21,37 @@
     1. Open test files (e.g. linreg files) and ensure that TMB runs
     2.  After running one model, execute `precompile()`; next model run will complete precompilation
     3. When installing and upgrading R & Rtools, make sure all `.o`, `.0s` and `.dll` files from previous models are removed. They will no longer be compatible with the upgrades
+
+# Windows debugging
+
+There are sometimes problems getting `gdbsource` working on Windows. Using `Rtools34` the following steps were required.
+Assuming we are running 64 bit R, first verify we are accessing the 64 bit versions of `g++`, `gdb` and `Rterm` by running
+
+```
+> shell("where g++")
+c:\Rtools\mingw_32\bin\g++.exe
+> shell("where gdb")
+C:\Rtools\bin\gdb.exe
+c:\Rtools\mingw_32\bin\gdb.exe
+> shell("where Rterm")
+INFO: Could not find files for the given pattern(s).
+```
+
+There *first* occurrence is what matters i.e. must be the 64 bit version. In this case we have a problem.
+We can modify the PATH from within R using this function:
+
+```R
+fixwinpath <- function() {
+  PATH <- Sys.getenv("PATH")
+  PATH <- paste0(R.home(), "/bin/x64;", PATH)
+  PATH <- paste0("c:/Rtools/mingw_64/bin;", PATH)
+  Sys.setenv(PATH=PATH)
+}
+```
+
+After running `fixwinpath()` you should get the correct 64 bit locations of all commands.
+To get `gdbsource` working you must
+
+* Put `fixwinpath()` at the top of your R script.
+* Remember to compile with `compile(file, "-O1 -g", DLLFLAGS="")`
+
