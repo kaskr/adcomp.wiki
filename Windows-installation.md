@@ -56,3 +56,6 @@ To get `gdbsource` working you must
 * Remember to compile with `compile(file, "-O1 -g", DLLFLAGS="")` (Without `DLLFLAGS=""` you won't get line number info)
 * If you are using a `precompile()` version of TMB further add `libtmb=FALSE` to the `compile` command.
 
+### Additional hints
+
+* `fixwinpath()` works *per session* hence does not change the global `PATH`. It may be preferable to add it to `~/.Rprofile` so that it is invoked for every R session.
