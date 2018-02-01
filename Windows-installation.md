@@ -49,10 +49,10 @@ fixwinpath <- function() {
 }
 ```
 
-After running `fixwinpath()` you should get the correct 64 bit locations of all commands.
+After running `fixwinpath()` you should get the correct 64 bit locations when running the above `shell` commands.
 To get `gdbsource` working you must
 
 * Put `fixwinpath()` at the top of your R script.
-* Remember to compile with `compile(file, "-O1 -g", DLLFLAGS="")`
+* Remember to compile with `compile(file, "-O1 -g", DLLFLAGS="")` (Without `DLLFLAGS=""` you won't get line number info)
 * If you are using a `precompile()` version of TMB further add `libtmb=FALSE` to the `compile` command.
 
