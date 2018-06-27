@@ -146,15 +146,17 @@ In RStudio:
 
 **RStudio integration**
 
-From TMB version 1.7.12 one can integrate TMB with Rstudio by `TMB:::setupRStudio()`. The integration is triggered *per session* by `library(TMB)`.
+From TMB version 1.7.12 one can integrate TMB with Rstudio by `TMB:::setupRStudio()`. The integration is triggered *per session* by `library(TMB)`. Wait 30-60 sec for features to load in the session.
+
 What works:
-- Tested in Linux and Windows with RStudio version 1.0.35.
-- 'sourceCpp' button works **after loading TMB**. Error messages are displayed nicely in separate window (however note that ```getwd()``` must be the containing folder of the cpp file).
+- No side effects if not running RStudio or not running TMB.
+- Static code analyzer gives C++ auto-completion (start typing then hit tab key) and on-the-fly error checking.
+- Snippet to quickly setup an initial model template (by typing 'tmb' in an empty R script).
+- Compile error messages are displayed nicely in separate window (however note that ```getwd()``` must be the containing folder of the cpp file).
+- 'sourceCpp' button compiles cpp file and displays errors.
 - Works in conjunction with ```precompile()```.
 - Also works in conjunction with add-on package 'TMBdebug'.
-- No side effects if **not** running RStudio or **not** running TMB.
-- Static code analyzer works (C++ auto completion and on the fly error checking).
-- Snippet to quickly setup an initial model template (by typing 'tmb' in an empty R script).
+- Tested in Linux and Windows with RStudio version 1.0.35; Mac tested with RStudio 1.1.442. 
 
 ***
 
