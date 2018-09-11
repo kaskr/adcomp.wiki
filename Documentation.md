@@ -11,5 +11,6 @@ The TMB documentation consists of several parts:
   * Examples are placed in the folder `tmb_examples`.
   * Each example has two parts: `.R` and `.cpp` file.
   * To run the mvrw example, say, type in R: `source("mvrw.R")`.
+  * Another list of examples can be found [here](https://github.com/skaug/tmb-case-studies)
 * **Book** [The comprehensive TMB documentation](http://kaskr.github.io/adcomp/_book/Introduction.html). 
 * **Videos** [TMB tutorials](https://www.youtube.com/channel/UC1Ba1sdtY7JgS2HNCIwzcnA). 
