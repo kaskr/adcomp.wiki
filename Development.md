@@ -91,6 +91,7 @@ TMB uses some features that are against the CRAN polices (e.g. calling `abort()`
     #define TMB_LIB_INIT R_init_mypkg
     #include <TMB.hpp>
     ```
+  In addition this enables 'C-callables' `tmb_forward` and `tmb_reverse` required by `tmbstan`.
 * To avoid notes such as `Found ‘_ZSt4cout’, possibly from ‘std::cout’ (C++)` use the CRAN version of TMB when checking the package.
 * To avoid the warning `Found ‘_abort’, possibly from ‘abort’` make sure the preprocessor flag `-DTMB_SAFEBOUNDS` does not appear during compilation (if you use your own Makefile pass `safebounds=FALSE` to `compile`).
 * To avoid the warning `Found non-API call to R: ‘R_RunExitFinalizers’` make sure the preprocessor flag `-DTMB_SAFEUNLOAD` does not appear during compilation (if you use your own Makefile pass `safeunload=FALSE` to `compile`).
