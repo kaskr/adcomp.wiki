@@ -17,6 +17,11 @@ Remember to
 * Restart R after installing Rtools.
 
 ## Mac OS - installing the required tools
+On Mojave (Mac OS 10.14.1) it may be necessary to install command line developer tools by running the following two commands in a Terminal:
+```
+ xcode-select --install
+ sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target / 
+```
 
 On High Sierra (Mac OS 10.13.1) it may be necessary to install command line developer tools by running the following code in a Terminal:
 ```
