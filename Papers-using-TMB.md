@@ -1,21 +1,24 @@
 List of papers that uses TMB (first come, first served):
 
-### In press
-* Wang, S., Cadigan, N.G., and Benoît, H. 2016. Inference about regression parameters using highly stratified survey count data with over-dispersion and repeated measurements. Journal of Applied Statistics. In Press.  http://www.tandfonline.com/doi/full/10.1080/02664763.2016.1191622
-* C. Konrad, N.G. Cadigan, and J. Brattey. 2016. Reporting rate of tagging experiments for cod (Gadus morhua). 
-Environmental and Ecological Statistics. In press. http://link.springer.com/article/10.1007/s10651-016-0344-0?wt_mc=internal.event.1.SEM.ArticleAuthorOnlineFirst
-* Thorson, J.T., and Barnett, L.A.K. In press. Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES J. Mar. Sci.
-* Thorson, J.T., Fonner, R., Haltuch, M., Ono, K., and Winker, H. In press. Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Can. J. Fish. Aquat. Sci. doi:10.1139/cjfas-2015-0598. (http://www.nrcresearchpress.com/doi/abs/10.1139/cjfas-2015-0598)
-* Kai, Mikihiko, Thorson, J. T., Piner, Kevin, and Maunder, Mark N.  In press. Spatio-temporal variation in size-structured populations using fishery data: an application to shortfin mako (Isurus oxyrinchus) in the Pacific Ocean. Canadian Journal of Fisheries and Aquatic Sciences
-* Thorson, J., Munch, S, and Swain, D. In press. Identifying partial regulation in community dynamics using spatio-temporal models. Ecology. 
-* Albertsen, C. M., Nielsen, A., and Thygesen, U. H. In press. Choosing the observational likelihood in state-space stock assessment models. Canadian Journal of Fisheries and Aquatic Sciences. doi: [10.1139/cjfas-2015-0532](http://dx.doi.org/10.1139/cjfas-2015-0532)
-* Whoriskey, K., Auger-Méthé, M., Albertsen, C. M., Whoriskey, F. G., Binder, T. R., Krueger, C. C., and Flemming, J. M. In press. A Hidden Markov Movement Model for rapidly identifying behavioral states from animal tracks. Ecology and Evolution. doi: [10.1002/ece3.2795](http://dx.doi.org/10.1002/ece3.2795)
+### 2019
+* Weiss D.J., Lucas T.C.D., Nguyen M., et al. (2019) Mapping the global prevalence, incidence, and mortality of Plasmodium falciparum, 2000–17: a spatial and temporal modelling study. Lancet. doi: [10.1016/S0140-6736(19)31097-9](https://doi.org/10.1016/S0140-6736(19)31097-9)
+* Battle K.E., Lucas T.C.D., Nguyen M., et al. (2019) Mapping the global endemicity and clinical burden of Plasmodium vivax, 2000–17: a spatial and temporal modelling study. Lancet. doi: [10.1016/S0140-6736(19)31096-7](https://doi.org/10.1016/S0140-6736(19)31096-7)
 
 ### 2017
+
+* Whoriskey, K., Auger-Méthé, M., Albertsen, C. M., Whoriskey, F. G., Binder, T. R., Krueger, C. C., and Flemming, J. M. 2017. A Hidden Markov Movement Model for rapidly identifying behavioral states from animal tracks. Ecology and Evolution. doi: [10.1002/ece3.2795](http://dx.doi.org/10.1002/ece3.2795)
+* Thorson, J., Munch, S, and Swain, D. 2017. Estimating partial regulation in spatiotemporal models of community dynamics. Ecology. 
+* Kai, Mikihiko, Thorson, J. T., Piner, Kevin, and Maunder, Mark N.  2017. Spatio-temporal variation in size-structured populations using fishery data: an application to shortfin mako (Isurus oxyrinchus) in the Pacific Ocean. Canadian Journal of Fisheries and Aquatic Sciences
+* Thorson, J.T., Fonner, R., Haltuch, M., Ono, K., and Winker, H. 2017. Accounting for spatiotemporal variation and fisher targeting when estimating abundance from multispecies fishery data. Can. J. Fish. Aquat. Sci. doi:10.1139/cjfas-2015-0598. (http://www.nrcresearchpress.com/doi/abs/10.1139/cjfas-2015-0598)
+* Thorson, J.T., and Barnett, L.A.K. 2017. Comparing estimates of abundance trends and distribution shifts using single- and multispecies models of fishes and biogenic habitat. ICES J. Mar. Sci.
+* Wang, S., Cadigan, N.G., and Benoît, H. 2017. Inference about regression parameters using highly stratified survey count data with over-dispersion and repeated measurements. Journal of Applied Statistics.   http://www.tandfonline.com/doi/full/10.1080/02664763.2016.1191622
 * Auger-Méthé, M., Albertsen, C. M., Jonsen, I. D., Derocher, A. E., Lidgard, D. C., Studholme, K. R., Bowen, W. D., Crossin, G. T., and Flemming, J. M. 2017. Spatiotemporal modelling of marine movement data using Template Model Builder. Marine Ecology Progress Series 565:237-249. doi: [10.3354/meps12019](http://dx.doi.org/10.3354/meps12019)
 * Brooks, M. E., Clements, C., Pemberton, J., and Ozgul, A. 2017. Estimation of Individual Growth Trajectories When Repeated Measures Are Missing. The American Naturalist 190(3): 377-388. https://doi.org/10.1086/692797
 
 ### 2016
+* C. Konrad, N.G. Cadigan, and J. Brattey. 2016. Reporting rate of tagging experiments for cod (Gadus morhua). 
+Environmental and Ecological Statistics. http://link.springer.com/article/10.1007/s10651-016-0344-0?wt_mc=internal.event.1.SEM.ArticleAuthorOnlineFirst
+* Albertsen, C. M., Nielsen, A., and Thygesen, U. H. 2016. Choosing the observational likelihood in state-space stock assessment models. Canadian Journal of Fisheries and Aquatic Sciences. doi: [10.1139/cjfas-2015-0532](http://dx.doi.org/10.1139/cjfas-2015-0532)
 * Berg, C. W., & Nielsen, A. 2016. Accounting for correlated observations in an age-based state-space stock assessment model. ICES Journal of Marine Science, 73(7), 1788-1797.
 * Thorson, J., Pinsky, M., and Ward, E.  2016.  Model-based inference for estimating shifts in species distribution, area occupied, and center of gravity.  Methods in Ecology and Evolution, 7(8): 990–1002.  DOI: 10.1111/2041-210X.12567.  (http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12567/abstract?campaign=woletoc)
 * Kristensen, K., Nielsen, A., Berg, C.W., Skaug, H.J., Bell, B. 2016,
