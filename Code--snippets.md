@@ -5,6 +5,7 @@ Place your useful code snippets here for the benefit of others.
 
 ***
 **Ensuring function remains positive** (stolen from DF and ADMB manual with shame!!! - and modified such that branching is being taped, see also [Things you should NOT do in TMB](Things-you-should-NOT-do-in-TMB))
+Note, thas this function only works for models **without random effects**.
 ```c++
 template<class Type>
 Type posfun(Type x, Type eps, Type &pen){
