@@ -14,6 +14,7 @@ List of papers that uses TMB (first come, first served):
 * Wang, S., Cadigan, N.G., and Benoît, H. 2017. Inference about regression parameters using highly stratified survey count data with over-dispersion and repeated measurements. Journal of Applied Statistics.   http://www.tandfonline.com/doi/full/10.1080/02664763.2016.1191622
 * Auger-Méthé, M., Albertsen, C. M., Jonsen, I. D., Derocher, A. E., Lidgard, D. C., Studholme, K. R., Bowen, W. D., Crossin, G. T., and Flemming, J. M. 2017. Spatiotemporal modelling of marine movement data using Template Model Builder. Marine Ecology Progress Series 565:237-249. doi: [10.3354/meps12019](http://dx.doi.org/10.3354/meps12019)
 * Brooks, M. E., Clements, C., Pemberton, J., and Ozgul, A. 2017. Estimation of Individual Growth Trajectories When Repeated Measures Are Missing. The American Naturalist 190(3): 377-388. https://doi.org/10.1086/692797
+* Baktoft, H., Gjelland, K. Ø., Økland, F., and Thygesen, U. H. 2017. Positioning of aquatic animals based on time-of-arrival and random walk models using YAPS (Yet Another Positioning Solver). Scientific Reports, 7(1), 14294. doi: [10.1038/s41598-017-14278-z](https://doi.org/10.1038/s41598-017-14278-z)
 
 ### 2016
 * C. Konrad, N.G. Cadigan, and J. Brattey. 2016. Reporting rate of tagging experiments for cod (Gadus morhua). 
