@@ -1,9 +1,13 @@
 List of papers that uses TMB (first come, first served):
 ###2020
-*
+* Gruss A., Gao, J., Thorson, J.T., Roper, C., Thompson, G, Boldt, J., & Lauth, R. (2020). Estimating synchronous changes in condition and density in eastern Bering Sea fishes. Marine Ecology Progress Series. doi: [10.3354/meps13213](https://doi.org/10.3354/meps13213) 
+* Gao, J., Thorson, J. T., Szuwalski, C., & Wang, H. Y. (2020). Historical dynamics of the demersal fish community in the East and South China Seas. Marine and Freshwater Research. doi: [10.1071/MF18472](https://doi.org/10.1071/MF18472)
+
 ### 2019
 * Weiss D.J., Lucas T.C.D., Nguyen M., et al. (2019) Mapping the global prevalence, incidence, and mortality of Plasmodium falciparum, 2000–17: a spatial and temporal modelling study. Lancet. doi: [10.1016/S0140-6736(19)31097-9](https://doi.org/10.1016/S0140-6736(19)31097-9)
 * Battle K.E., Lucas T.C.D., Nguyen M., et al. (2019) Mapping the global endemicity and clinical burden of Plasmodium vivax, 2000–17: a spatial and temporal modelling study. Lancet. doi: [10.1016/S0140-6736(19)31096-7](https://doi.org/10.1016/S0140-6736(19)31096-7)
+* Perreault, A., Zheng, N., & Cadigan, N. (2019). Estimation of growth parameters based on length-stratified age samples. Canadian Journal of Fisheries and Aquatic Sciences. 999:1-12. doi: [10.1139/cjfas-2019-0129](https://doi.org/10.1139/cjfas-2019-0129)
+* Dey, R., Cadigan, N.G., & Zheng, N. (2019). Estimation of the Von Bertalanffy growth model when ages are measured with error. Journal of the Statistical Society. doi: [10.1111/rssc.12340](https://doi.org/10.1111/rssc.12340) 
 
 ### 2017
 
@@ -16,6 +20,11 @@ List of papers that uses TMB (first come, first served):
 * Auger-Méthé, M., Albertsen, C. M., Jonsen, I. D., Derocher, A. E., Lidgard, D. C., Studholme, K. R., Bowen, W. D., Crossin, G. T., and Flemming, J. M. 2017. Spatiotemporal modelling of marine movement data using Template Model Builder. Marine Ecology Progress Series 565:237-249. doi: [10.3354/meps12019](http://dx.doi.org/10.3354/meps12019)
 * Brooks, M. E., Clements, C., Pemberton, J., and Ozgul, A. 2017. Estimation of Individual Growth Trajectories When Repeated Measures Are Missing. The American Naturalist 190(3): 377-388. https://doi.org/10.1086/692797
 * Baktoft, H., Gjelland, K. Ø., Økland, F., and Thygesen, U. H. 2017. Positioning of aquatic animals based on time-of-arrival and random walk models using YAPS (Yet Another Positioning Solver). Scientific Reports, 7(1), 14294. doi: [10.1038/s41598-017-14278-z](https://doi.org/10.1038/s41598-017-14278-z)
+* Fan Zhang, Rick M. Rideout, Noel G. Cadigan. (2019). Spatiotemporal variations in juvenile mortality and cohort strength of Atlantic cod (Gadus morhua) off Newfoundland and Labrador. Canadian Journal of Fisheries and Aquatic Sciences, 77(3): 625-635. doi:[10.1139/cjfas-2019-0156](https://doi.org/10.1139/cjfas-2019-0156)
+* Nan Zheng and Noel Cadigan. (2019). Exact Likelihood for Basic Response-Stratified Sampling, With Application to Von Bertalanffy Growth Model Estimation. Open Journal of Statistics, 9: 623-642. doi: [0.4236/ojs.2019.96040](https://www.scirp.org/journal/paperinformation.aspx?paperid=96571)
+* Van Beveren, E., Duplisea, D., Castonguay, M., Doniol-Valcroze, T., Plourde, S., & Cadigan, N. G. (2017). How catch underreporting can bias stock assessment of and advice for northwest Atlantic mackerel and a possible resolution using censored catch. Fisheries research, 194, 146-154. doi: [10.1016/j.fishres.2017.05.015](https://doi.org/10.1016/j.fishres.2017.05.015)
+* Thorson, J. T., Munch, S. B., Cope, J. M., & Gao, J. (2017). Predicting life history parameters for all fishes worldwide. Ecological Applications, 27(8), 2262-2276. doi: [10.1002/eap.1606](https://doi.org/10.1002/eap.1606)
+* Cadigan, N. G., Wade, E., & Nielsen, A. (2017). A spatiotemporal model for snow crab (Chionoecetes opilio) stock size in the southern Gulf of St. Lawrence. Canadian Journal of Fisheries and Aquatic Sciences, 74(11), 1808-1820. doi: [10.1139/cjfas-2016-0260](https://doi.org/10.1139/cjfas-2016-0260)
 
 ### 2016
 * C. Konrad, N.G. Cadigan, and J. Brattey. 2016. Reporting rate of tagging experiments for cod (Gadus morhua). 
