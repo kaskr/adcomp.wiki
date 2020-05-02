@@ -1,5 +1,6 @@
 List of papers that uses TMB (first come, first served):
-
+###2020
+*
 ### 2019
 * Weiss D.J., Lucas T.C.D., Nguyen M., et al. (2019) Mapping the global prevalence, incidence, and mortality of Plasmodium falciparum, 2000–17: a spatial and temporal modelling study. Lancet. doi: [10.1016/S0140-6736(19)31097-9](https://doi.org/10.1016/S0140-6736(19)31097-9)
 * Battle K.E., Lucas T.C.D., Nguyen M., et al. (2019) Mapping the global endemicity and clinical burden of Plasmodium vivax, 2000–17: a spatial and temporal modelling study. Lancet. doi: [10.1016/S0140-6736(19)31096-7](https://doi.org/10.1016/S0140-6736(19)31096-7)
