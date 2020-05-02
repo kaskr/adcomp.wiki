@@ -1,5 +1,5 @@
 List of papers that uses TMB (first come, first served):
-###2020
+### 2020
 * Gruss A., Gao, J., Thorson, J.T., Roper, C., Thompson, G, Boldt, J., & Lauth, R. (2020). Estimating synchronous changes in condition and density in eastern Bering Sea fishes. Marine Ecology Progress Series. doi: [10.3354/meps13213](https://doi.org/10.3354/meps13213) 
 * Gao, J., Thorson, J. T., Szuwalski, C., & Wang, H. Y. (2020). Historical dynamics of the demersal fish community in the East and South China Seas. Marine and Freshwater Research. doi: [10.1071/MF18472](https://doi.org/10.1071/MF18472)
 
