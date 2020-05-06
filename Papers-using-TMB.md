@@ -1,11 +1,11 @@
 List of papers that uses TMB (most recent first):
 ### 2020
-* Trijoulet, V., Fay, G., & Miller, T.J. (2020). Performance of a state-space multispecies model: what are the consequences of ignoring predation and stochastic processes in stock assessments? Journal of Applied Ecology doi: [10.1111/1365-2664.13515] 
+* Trijoulet, V., Fay, G., & Miller, T.J. (2020). Performance of a state-space multispecies model: what are the consequences of ignoring predation and stochastic processes in stock assessments? Journal of Applied Ecology doi: [10.1111/1365-2664.13515] (https://doi.org/10.1111/1365-2664.13515)
 * Gruss A., Gao, J., Thorson, J.T., Roper, C., Thompson, G, Boldt, J., & Lauth, R. (2020). Estimating synchronous changes in condition and density in eastern Bering Sea fishes. Marine Ecology Progress Series. doi: [10.3354/meps13213](https://doi.org/10.3354/meps13213) 
 * Gao, J., Thorson, J. T., Szuwalski, C., & Wang, H. Y. (2020). Historical dynamics of the demersal fish community in the East and South China Seas. Marine and Freshwater Research. doi: [10.1071/MF18472](https://doi.org/10.1071/MF18472)
 
 ### 2019
-* Trijoulet, V., Fay, G., Curti, K., Smith, B., & Miller, T.J. (2019). Performance of multispecies assessment models: insights on the influence of diet data. ICES Journal of Marine Science. doi: [10.1093/icesjms/fsz053]
+* Trijoulet, V., Fay, G., Curti, K., Smith, B., & Miller, T.J. (2019). Performance of multispecies assessment models: insights on the influence of diet data. ICES Journal of Marine Science. doi: [10.1093/icesjms/fsz053] (https://doi.org/10.1093/icesjms/fsz053)
 * Weiss D.J., Lucas T.C.D., Nguyen M., et al. (2019) Mapping the global prevalence, incidence, and mortality of Plasmodium falciparum, 2000–17: a spatial and temporal modelling study. Lancet. doi: [10.1016/S0140-6736(19)31097-9](https://doi.org/10.1016/S0140-6736(19)31097-9)
 * Battle K.E., Lucas T.C.D., Nguyen M., et al. (2019) Mapping the global endemicity and clinical burden of Plasmodium vivax, 2000–17: a spatial and temporal modelling study. Lancet. doi: [10.1016/S0140-6736(19)31096-7](https://doi.org/10.1016/S0140-6736(19)31096-7)
 * Perreault, A., Zheng, N., & Cadigan, N. (2019). Estimation of growth parameters based on length-stratified age samples. Canadian Journal of Fisheries and Aquatic Sciences. 999:1-12. doi: [10.1139/cjfas-2019-0129](https://doi.org/10.1139/cjfas-2019-0129)
