@@ -145,7 +145,7 @@ In RStudio:
 
 ***
 
-**RStudio integration**
+## RStudio integration
 
 From TMB version 1.7.12 one can integrate TMB with Rstudio by `TMB:::setupRStudio()`. The integration is triggered *per session* by `library(TMB)`. Wait 30-60 sec for features to load in the session.
 
