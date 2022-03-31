@@ -59,3 +59,5 @@ TMB on Windows requires [Rtools](https://cran.r-project.org/bin/windows/Rtools/)
 * **After updating R on Windows I can no longer compile TMB models.** You probably need to update Rtools to the version matching your new R version - see the [Rtoools compatibility table](https://cran.r-project.org/bin/windows/Rtools/).
 * **Can I reduce the size of binary model files (*.so) on Linux?**
 You can add ```SHLIB_CXXLD = $(CXX) -Wl,-s``` to Makevars see ```?TMB:::compile```.
+* **Can I split my TMB project into several compilation units to avoid re-compiling the entire project for every small change that I make?**
+See the example [here](https://github.com/kaskr/adcomp/tree/master/tmb_syntax/compilation_units).
