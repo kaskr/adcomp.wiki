@@ -13,3 +13,8 @@ A simple example is available [here](https://github.com/kaskr/example_cpp).
    ```R
    TMB:::install.contrib("https://github.com/swihart/tmb_mrim/archive/master.zip")
    ```
+* [One-step-ahead residuals](https://github.com/vtrijoulet/OSA_multivariate_dists) for multivariate distributions. Install using
+   ```R
+   TMB:::install.contrib("https://github.com/vtrijoulet/OSA_multivariate_dists/archive/main.zip")
+   ```
+
