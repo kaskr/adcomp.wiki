@@ -1,3 +1,6 @@
+# OLD - OUTDATED!
+# IF YOU KNOW HOW, PLEASE FEEL FREE TO ADAPT THESE INSTRUCTIONS TO NEW RTOOLS - THANKS!
+
 # Installation of TMB on Windows
 
 (Instructions provided by Robert O'Boyle)
