@@ -10,11 +10,8 @@ You will also need compiler tools.
 
 ## Windows - installing required tools
 
-On Windows install the [Rtools](http://cran.r-project.org/bin/windows/Rtools/) matching your R-version.
-Remember to
-
-* Mark the check box that allows the installer to modify your `PATH`.
-* Restart R after installing Rtools.
+On Windows, install the [Rtools](http://cran.r-project.org/bin/windows/Rtools/) matching your R-version.
+From [Rtools4.2](https://cran.r-project.org/bin/windows/Rtools/rtools42/rtools.html) the procedure is simpler than before: Just click on the 'Rtools42 installer' and follow the instructions (you do *not* need to modify your `PATH` and you do *not* need to restart R after installing Rtools).
 
 ## Mac OS - installing the required tools
 On Mojave (Mac OS 10.14.1) it may be necessary to install command line developer tools by running the following two commands in a Terminal:
