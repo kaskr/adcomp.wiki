@@ -17,7 +17,10 @@ From [Rtools4.2](https://cran.r-project.org/bin/windows/Rtools/rtools42/rtools.h
 The debugger is recommended but not strictly required. To get it working under Rtools42:
 
   1. Start a shell by clicking `StartMenu -> Rtools4.2 -> Rtools4.2-bash`
-  2. Install gdb by running the command `pacman -Sy gdb`
+  2. Install gdb by running the command (copy-paste doesn't work here)
+     ```shell
+     pacman -Sy gdb
+     ```
   3. From R, modify your PATH permanently so the R executable can be found from the gdb shell:
      ```r
      write('Sys.setenv(PATH=paste(R.home("bin"),Sys.getenv("PATH"),sep=";"))',file="~/.Rprofile",append = TRUE)
