@@ -67,3 +67,7 @@ libs <- paste(get_static(), "$(SHLIB_OPENMP_CXXFLAGS)")
 compile("ar1_4D.cpp",super=FALSE,framework="TMBad",CPPFLAGS=" -DTMBAD_SUPERNODAL -DEIGEN_USE_BLAS -DEIGEN_USE_LAPACKE", PKG_LIBS=libs, CLINK_CPPFLAGS="-I/ucrt64/include")
 ```
 
+*Explanation*
+
+- Documentation for the linker is here: https://sourceware.org/binutils/docs/ld/WIN32.html
+  Note the useful `verbose` option: `compile(, PKG_LIBS="-Wl,-verbose")`
