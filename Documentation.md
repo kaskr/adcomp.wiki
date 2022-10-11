@@ -1,7 +1,7 @@
 The TMB documentation consists of several parts:
 * **R functions** are documented as an ordinary R package
   * You can type `help(MakeADFun)` in R to get help on a function.
-  * You can build a [pdf file of all the R documentation](https://cran.r-project.org/web/packages/TMB/TMB.pdf) (see main readme file).
+  * The manual is available from CRAN as [pdf](https://cran.r-project.org/web/packages/TMB/TMB.pdf) or [html](https://search.r-project.org/CRAN/refmans/TMB/html/00Index.html).
 * **C++ functions** 
   * Referred to as API. Docs are generated directly from source code using Doxygen.
   * You need to manually run doxygen to build the docs (see main readme file). 
