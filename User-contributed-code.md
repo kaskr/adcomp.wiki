@@ -17,4 +17,7 @@ A simple example is available [here](https://github.com/kaskr/example_cpp).
    ```R
    TMB:::install.contrib("https://github.com/vtrijoulet/OSA_multivariate_dists/archive/main.zip")
    ```
-
+* [Atomic symmetric matrix square root](https://github.com/lawlerem/adcomp_sqrtm). Install using
+   ```R
+   TMB:::install.contrib("https://github.com/lawlerem/adcomp_sqrtm/archive/master.zip")
+   ```
