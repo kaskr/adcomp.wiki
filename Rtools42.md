@@ -8,12 +8,12 @@ This temporary wiki page collects information about how to install and use the n
 
 - How to install Rtools (must be portable)
 - How to get gdb working (in a portable way). gdb no longer comes with Rtools by default.
-- How to use custom SuiteSparse installation (current `?compile` assumes Rtools40 and are therefore outdated) 
+- How to use custom SuiteSparse installation (current `?compile` assumes Rtools40 and are therefore outdated). **Update:** Might not be relevant when `Matrix-1.7.0` is published.
 - How to fix problem with very long linking time when using precompiled TMB and `framework='TMBad'`.
 
 ### gdb
 
-Is this portable?:
+Is this a reliable way to install gdb on Windows?:
 
 ```r
 system("pacman -Sy --noconfirm gdb")
